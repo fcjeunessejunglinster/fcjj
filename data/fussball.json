@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T21:03:18.956Z",
+ "stand": "2026-11-28T22:32:36.281Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -23097,6 +23097,18 @@
    "tabelle": [
     {
      "pl": 1,
+     "id": 46225,
+     "n": "FC Lorentzweiler",
+     "sp": 3,
+     "s": 3,
+     "u": 0,
+     "nl": 0,
+     "t": 14,
+     "g": 4,
+     "pkt": 9
+    },
+    {
+     "pl": 2,
      "id": 45382,
      "n": "ENT Walferdange/Lintgen/Steinsel",
      "sp": 2,
@@ -23108,19 +23120,19 @@
      "pkt": 6
     },
     {
-     "pl": 2,
-     "id": 46225,
-     "n": "FC Lorentzweiler",
+     "pl": 3,
+     "id": 46357,
+     "n": "ENT Biwer/Berbourg/UMW",
      "sp": 2,
-     "s": 2,
-     "u": 0,
+     "s": 1,
+     "u": 1,
      "nl": 0,
-     "t": 10,
-     "g": 2,
-     "pkt": 6
+     "t": 9,
+     "g": 6,
+     "pkt": 4
     },
     {
-     "pl": 3,
+     "pl": 4,
      "id": 44732,
      "n": "Jeunesse Junglinster",
      "sp": 3,
@@ -23132,43 +23144,19 @@
      "pkt": 4
     },
     {
-     "pl": 4,
+     "pl": 5,
      "id": 45920,
      "n": "FC Wiltz 71",
-     "sp": 2,
+     "sp": 3,
      "s": 1,
      "u": 0,
-     "nl": 1,
-     "t": 4,
-     "g": 4,
+     "nl": 2,
+     "t": 6,
+     "g": 8,
      "pkt": 3
     },
     {
-     "pl": 5,
-     "id": 46357,
-     "n": "ENT Biwer/Berbourg/UMW",
-     "sp": 1,
-     "s": 0,
-     "u": 1,
-     "nl": 0,
-     "t": 2,
-     "g": 2,
-     "pkt": 1
-    },
-    {
      "pl": 6,
-     "id": 46746,
-     "n": "ENT Schieren/Colmarberg/Erpeldange II",
-     "sp": 2,
-     "s": 0,
-     "u": 0,
-     "nl": 2,
-     "t": 3,
-     "g": 10,
-     "pkt": 0
-    },
-    {
-     "pl": 7,
      "id": 46518,
      "n": "ENT Feulen/Grevels/Heiderscheid",
      "sp": 2,
@@ -23177,6 +23165,18 @@
      "nl": 2,
      "t": 2,
      "g": 9,
+     "pkt": 0
+    },
+    {
+     "pl": 7,
+     "id": 46746,
+     "n": "ENT Schieren/Colmarberg/Erpeldange II",
+     "sp": 3,
+     "s": 0,
+     "u": 0,
+     "nl": 3,
+     "t": 7,
+     "g": 17,
      "pkt": 0
     }
    ],
@@ -23336,9 +23336,9 @@
       "n": "FC Lorentzweiler",
       "c": 500071
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 4,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 3 (Weidingen, synth.)"
     },
@@ -24381,13 +24381,13 @@
      "pl": 1,
      "id": 46189,
      "n": "CS Grevenmacher",
-     "sp": 2,
-     "s": 2,
+     "sp": 3,
+     "s": 3,
      "u": 0,
      "nl": 0,
-     "t": 25,
-     "g": 4,
-     "pkt": 6
+     "t": 29,
+     "g": 5,
+     "pkt": 9
     },
     {
      "pl": 2,
@@ -24405,12 +24405,12 @@
      "pl": 3,
      "id": 46219,
      "n": "FC Lorentzweiler",
-     "sp": 2,
+     "sp": 3,
      "s": 2,
      "u": 0,
-     "nl": 0,
-     "t": 13,
-     "g": 4,
+     "nl": 1,
+     "t": 14,
+     "g": 8,
      "pkt": 6
     },
     {
@@ -24605,9 +24605,9 @@
       "n": "FC Lorentzweiler",
       "c": 500071
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Grevenmacher, synth.)"
     },
@@ -24798,6 +24798,18 @@
     },
     {
      "pl": 4,
+     "id": 44755,
+     "n": "Victoria Rosport I",
+     "sp": 3,
+     "s": 1,
+     "u": 1,
+     "nl": 1,
+     "t": 5,
+     "g": 3,
+     "pkt": 4
+    },
+    {
+     "pl": 5,
      "id": 45396,
      "n": "FC Koeppchen Wormeldange",
      "sp": 3,
@@ -24809,27 +24821,15 @@
      "pkt": 2
     },
     {
-     "pl": 5,
-     "id": 44755,
-     "n": "Victoria Rosport I",
-     "sp": 2,
-     "s": 0,
-     "u": 1,
-     "nl": 1,
-     "t": 1,
-     "g": 2,
-     "pkt": 1
-    },
-    {
      "pl": 6,
      "id": 46192,
      "n": "CS Grevenmacher I",
-     "sp": 2,
+     "sp": 3,
      "s": 0,
      "u": 0,
-     "nl": 2,
-     "t": 0,
-     "g": 5,
+     "nl": 3,
+     "t": 1,
+     "g": 9,
      "pkt": 0
     }
    ],
