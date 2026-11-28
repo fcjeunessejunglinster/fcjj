@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T13:33:40.861Z",
+ "stand": "2026-11-28T14:18:34.040Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25145,6 +25145,18 @@
    "tabelle": [
     {
      "pl": 1,
+     "id": 45896,
+     "n": "US Hostert II",
+     "sp": 3,
+     "s": 3,
+     "u": 0,
+     "nl": 0,
+     "t": 11,
+     "g": 5,
+     "pkt": 9
+    },
+    {
+     "pl": 2,
      "id": 46367,
      "n": "ENT UMW/Berbourg/Biwer II",
      "sp": 2,
@@ -25156,27 +25168,15 @@
      "pkt": 6
     },
     {
-     "pl": 2,
-     "id": 45896,
-     "n": "US Hostert II",
-     "sp": 2,
-     "s": 2,
-     "u": 0,
-     "nl": 0,
-     "t": 7,
-     "g": 3,
-     "pkt": 6
-    },
-    {
      "pl": 3,
      "id": 46201,
      "n": "US Moutfort-Medingen",
-     "sp": 2,
+     "sp": 3,
      "s": 1,
      "u": 0,
-     "nl": 1,
-     "t": 12,
-     "g": 5,
+     "nl": 2,
+     "t": 14,
+     "g": 9,
      "pkt": 3
     },
     {
@@ -25193,26 +25193,26 @@
     },
     {
      "pl": 5,
-     "id": 45374,
-     "n": "Résidence Walferdange II",
-     "sp": 2,
-     "s": 0,
+     "id": 46169,
+     "n": "Alisontia Steinsel II",
+     "sp": 3,
+     "s": 1,
      "u": 0,
      "nl": 2,
-     "t": 3,
-     "g": 7,
-     "pkt": 0
+     "t": 10,
+     "g": 29,
+     "pkt": 3
     },
     {
      "pl": 6,
-     "id": 46169,
-     "n": "Alisontia Steinsel II",
-     "sp": 2,
+     "id": 45374,
+     "n": "Résidence Walferdange II",
+     "sp": 3,
      "s": 0,
      "u": 0,
-     "nl": 2,
-     "t": 3,
-     "g": 23,
+     "nl": 3,
+     "t": 9,
+     "g": 14,
      "pkt": 0
     }
    ],
