@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T19:18:19.017Z",
+ "stand": "2026-11-28T20:18:19.760Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -24008,54 +24008,42 @@
     },
     {
      "pl": 2,
-     "id": 45769,
-     "n": "ENT Izeg/Sandweiler I",
-     "sp": 2,
-     "s": 1,
+     "id": 45899,
+     "n": "US Hostert II",
+     "sp": 3,
+     "s": 2,
      "u": 0,
      "nl": 1,
-     "t": 8,
-     "g": 7,
-     "pkt": 3
+     "t": 11,
+     "g": 9,
+     "pkt": 6
     },
     {
      "pl": 3,
-     "id": 45899,
-     "n": "US Hostert II",
-     "sp": 2,
-     "s": 1,
+     "id": 44734,
+     "n": "Jeunesse Junglinster I",
+     "sp": 3,
+     "s": 2,
      "u": 0,
      "nl": 1,
-     "t": 5,
-     "g": 6,
-     "pkt": 3
+     "t": 6,
+     "g": 5,
+     "pkt": 6
     },
     {
      "pl": 4,
-     "id": 44734,
-     "n": "Jeunesse Junglinster I",
-     "sp": 2,
+     "id": 45769,
+     "n": "ENT Izeg/Sandweiler I",
+     "sp": 3,
      "s": 1,
      "u": 0,
-     "nl": 1,
-     "t": 3,
-     "g": 4,
+     "nl": 2,
+     "t": 9,
+     "g": 10,
      "pkt": 3
     },
     {
      "pl": 5,
-     "id": 46003,
-     "n": "Yellow Boys Weiler-la-Tour I",
-     "sp": 2,
-     "s": 0,
-     "u": 1,
-     "nl": 1,
-     "t": 3,
-     "g": 4,
-     "pkt": 1
-    },
-    {
-     "pl": 6,
      "id": 46355,
      "n": "ENT Biwer/Berbourg/UMW",
      "sp": 3,
@@ -24064,6 +24052,18 @@
      "nl": 2,
      "t": 3,
      "g": 6,
+     "pkt": 1
+    },
+    {
+     "pl": 6,
+     "id": 46003,
+     "n": "Yellow Boys Weiler-la-Tour I",
+     "sp": 3,
+     "s": 0,
+     "u": 1,
+     "nl": 2,
+     "t": 6,
+     "g": 10,
      "pkt": 1
     }
    ],
@@ -24242,9 +24242,9 @@
       "n": "US Hostert II",
       "c": 500059
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 6,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Am Dieltchen (Weiler, synth.)"
     },
