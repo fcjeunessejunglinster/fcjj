@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T20:48:20.946Z",
+ "stand": "2026-11-28T21:03:18.956Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -24968,9 +24968,9 @@
       "n": "CS Grevenmacher I",
       "c": 500050
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Ralingen (synth.)"
     },
