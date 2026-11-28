@@ -245,10 +245,34 @@ function buvetteSchichten(d, ab = Date.now()) {
   }
   return aus.filter(s => s.bis > ab).sort((a, b) => a.von - b.von);
 }
-async function buvetteSchicht(id) {
+// Heim-/Auswärtstausch laut SportEasy (gleicher Code in index.html und im Worker; vom Verein, 28.11.2026):
+// Zeigt SportEasy für ein Jugendspiel (gleiche Kategorie, gleicher Tag, Anstoß ±90 min, Gegnername) das Heimrecht anders
+// als die FLF, werden Heim und Gast getauscht (Ort aus SportEasy, sonst offen). Markiert mit sp.tausch.
+function seHeimTausch(d, seSpiele) {
+  if (!d || !seSpiele?.length) return;
+  const kat = new Map();
+  for (const t of d.teams || []) for (const id of [...t.ids, ...(t.mit || [])]) kat.set(id, t.kat);
+  const woerter = n => n.toLowerCase().split(/[^a-z0-9à-ÿ]+/).filter(w => w.length > 3 && !["jeunesse", "junglinster"].includes(w));
+  const lxTag = x => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Luxembourg" }).format(new Date(x));
+  for (const k of Object.values(d.klassen || {})) for (const sp of k.spiele || []) {
+    if (sp.tausch) continue;
+    const wirH = kat.has(sp.h.id), wirA = kat.has(sp.a.id); if (wirH === wirA) continue;
+    const g = (wirH ? sp.a : sp.h).n.toLowerCase(), kt = kat.get(wirH ? sp.h.id : sp.a.id);
+    const e = seSpiele.find(x => x.kat === kt && lxTag(x.start) === lxTag(sp.d) && Math.abs(Date.parse(x.start) - Date.parse(sp.d)) <= 90 * 60e3
+      && woerter(/junglinster/i.test(x.links) ? x.rechts : x.links).some(w => g.includes(w)));
+    if (!e) continue;
+    const seWirHeim = /junglinster/i.test(e.links) ? e.lh : e.rh;
+    if (seWirHeim == null || seWirHeim === wirH) continue;
+    [sp.h, sp.a] = [sp.a, sp.h]; [sp.hs, sp.as] = [sp.as, sp.hs];
+    sp.flfOrt = sp.ort; sp.ort = e.ort || undefined; sp.tausch = true;
+  }
+}
+async function buvetteSchicht(id, env) {
   const r = await fetch(DATEN_URL, { cf: { cacheTtl: 300, cacheEverything: true } });
   if (!r.ok) return null;
-  return buvetteSchichten(await r.json()).find(x => x.id === id) || null;
+  const d = await r.json();
+  if (env?.SE_USER) try { seHeimTausch(d, (await seDaten(env)).spiele); } catch (e) {}
+  return buvetteSchichten(d).find(x => x.id === id) || null;
 }
 // Mail an den Verein bei jeder Ein- und Austragung (vom Verein, 20.11.2026), über Resend (resend.com, kostenlos):
 // Secret RESEND_API_KEY. Ohne eigene Domain darf Resend nur an die Adresse schicken, mit der das Konto angelegt wurde
@@ -301,7 +325,7 @@ export async function buvette(req, env, pfad) {
   }
   const name = String(x.name || "").trim().slice(0, 60), tel = String(x.tel || "").trim().slice(0, 30), notiz = String(x.notiz || "").trim().slice(0, 120);
   if (name.length < 3 || !/\d{6,}/.test(tel.replace(/\D/g, "") ) ) return bJson({ fehler: "daten" }, 400);
-  const sp = await buvetteSchicht(id);
+  const sp = await buvetteSchicht(id, env);
   if (!sp) return bJson({ fehler: "spiel" }, 400);
   if (eintrag.leute.length >= bMax(id)) return bJson({ fehler: "voll", belegt: eintrag.leute.length }, 409);
   // Tageslimit je Anschluss gegen Unfug
@@ -379,14 +403,15 @@ async function statistik(env, url) {
 // ---------------------------------------------------------------- Absagen aus SportEasy (vom Verein, 27.11.2026)
 // Abgesagte Spiele (is_cancelled) aller Jugendkategorien in den nächsten 14 Tagen: nur Kategorie, Anstoß und die beiden
 // Mannschaftsnamen. Die App ordnet sie den FLF-Spielen zu (gleicher Tag, Gegnername). 10 Minuten zwischengespeichert.
-export async function absagen(req, env) {
-  if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: liveCors });
-  if (!env.SE_USER || !env.SE_PASSWORD) return liveJson({ fehler: "aus" }, 503, 300);
-  const cache = caches.default, schluessel = new Request("https://fcjj-live.intern/absagen");
+// Übersicht aus SportEasy für alle Jugendkategorien (10 min zwischengespeichert): Absagen, Ergebnisse der letzten 7 Tage
+// und alle Spiele (−1 bis +14 Tage) mit Heimrecht laut SportEasy (für getauschte Heim-/Auswärtsspiele; vom Verein, 28.11.2026).
+async function seDaten(env) {
+  const cache = caches.default, schluessel = new Request("https://fcjj-live.intern/se-daten");
   const alt = await cache.match(schluessel);
-  if (alt) return alt;
-  const jetzt = Date.now(), bis = jetzt + 14 * 864e5, aus = [], ergebnisse = [];
+  if (alt) return alt.json();
+  const jetzt = Date.now(), bis = jetzt + 14 * 864e5, aus = [], ergebnisse = [], spiele = [];
   let fehler = 0;
+  const name = x => x.full_name || x.short_name || "";
   for (const [kat, team] of Object.entries(SE_TEAMS)) {
     const r = await seHolen(env, `/v2.1/teams/${team}/events/`);
     if (!r.j) { fehler++; continue; }
@@ -394,19 +419,27 @@ export async function absagen(req, env) {
     const ev = new Map();
     for (const e of [...(r.j.results || []), ln.j?.last_event]) if (e?.id) ev.set(e.id, e);
     for (const e of ev.values()) {
+      if (!e.opponent_left || !e.opponent_right) continue;
       const t = Date.parse(e.start_at);
       // Ergebnisse der letzten 7 Tage (vom Verein, 28.11.2026): nur Spielstand, die App nimmt sie, solange die FLF keins hat.
       const tor = x => x?.score == null || x.score === "" ? null : +x.score;
-      if (!e.is_cancelled && e.opponent_left && e.opponent_right && t < jetzt && t > jetzt - 7 * 864e5 && tor(e.opponent_left) != null && tor(e.opponent_right) != null)
-        ergebnisse.push({ kat, start: e.start_at, links: e.opponent_left.full_name || e.opponent_left.short_name || "", rechts: e.opponent_right.full_name || e.opponent_right.short_name || "",
-          tl: tor(e.opponent_left), tr: tor(e.opponent_right) });
-      if (!e.is_cancelled || !e.opponent_left || !e.opponent_right || !(t > jetzt - 864e5 && t < bis)) continue;
-      aus.push({ kat, start: e.start_at, links: e.opponent_left.full_name || e.opponent_left.short_name || "", rechts: e.opponent_right.full_name || e.opponent_right.short_name || "" });
+      if (!e.is_cancelled && t < jetzt && t > jetzt - 7 * 864e5 && tor(e.opponent_left) != null && tor(e.opponent_right) != null)
+        ergebnisse.push({ kat, start: e.start_at, links: name(e.opponent_left), rechts: name(e.opponent_right), tl: tor(e.opponent_left), tr: tor(e.opponent_right) });
+      if (!(t > jetzt - 864e5 && t < bis)) continue;
+      if (e.is_cancelled) { aus.push({ kat, start: e.start_at, links: name(e.opponent_left), rechts: name(e.opponent_right) }); continue; }
+      const ort = [e.location?.name, e.location_name, e.place?.name, e.address?.name].find(x => typeof x === "string" && x.trim()) || null;
+      spiele.push({ kat, start: e.start_at, links: name(e.opponent_left), rechts: name(e.opponent_right),
+        lh: e.opponent_left.is_home ?? null, rh: e.opponent_right.is_home ?? null, ort: ort && ort.slice(0, 80) });
     }
   }
-  const antwort = liveJson({ stand: new Date().toISOString(), absagen: aus, ergebnisse, fehler }, 200, 600);
-  if (!fehler) await cache.put(schluessel, antwort.clone());
-  return antwort;
+  const daten = { stand: new Date().toISOString(), absagen: aus, ergebnisse, spiele, fehler };
+  if (!fehler) await cache.put(schluessel, new Response(JSON.stringify(daten), { headers: { "content-type": "application/json", "cache-control": "public, max-age=600" } }));
+  return daten;
+}
+export async function absagen(req, env) {
+  if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: liveCors });
+  if (!env.SE_USER || !env.SE_PASSWORD) return liveJson({ fehler: "aus" }, 503, 300);
+  return liveJson(await seDaten(env), 200, 600);
 }
 
 // ---------------------------------------------------------------- Freitags-Mail: offene Buvette-Schichten (vom Verein, 28.11.2026)
@@ -429,7 +462,9 @@ async function buvFreitagsMail(env, sofort = false) {
   // Immer die laufende Woche Montag–Sonntag (vom Verein, 28.11.2026), wie im Reiter „Buvette Help“.
   const jetzt = Date.now(), wt = ortszeit(new Date(jetzt)).tag || 7;
   const woche = new Set(Array.from({ length: 7 }, (_, i) => lxTag(new Date(jetzt + (i - (wt - 1)) * 864e5 + 3600e3 * 2))));
-  const alle = buvetteSchichten(await r.json(), jetzt).filter(x => woche.has(lxTag(new Date(x.von))));
+  const d = await r.json();
+  if (env.SE_USER) try { seHeimTausch(d, (await seDaten(env)).spiele); } catch (e) {}
+  const alle = buvetteSchichten(d, jetzt).filter(x => woche.has(lxTag(new Date(x.von))));
   const offen = [];
   for (const x of alle) { const n = (await bLaden(env, x.id))?.leute?.length || 0, max = bMax(x.id); if (n < max) offen.push({ ...x, n, max }); }
   if (!offen.length) { await buvMail(env, "Buvette: alle Schichten dieser Woche sind besetzt 🎉", ["Keine offenen Schichten – nichts zu posten."]); return; }
