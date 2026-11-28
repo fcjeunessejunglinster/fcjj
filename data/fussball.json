@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T20:18:19.760Z",
+ "stand": "2026-11-28T20:48:20.946Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -23356,9 +23356,9 @@
       "n": "ENT Schieren/Colmarberg/Erpeldange II",
       "c": 500107
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 7,
+     "as": 4,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Berbourg, synth.)"
     },
