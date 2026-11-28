@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T14:33:32.552Z",
+ "stand": "2026-11-28T14:48:45.496Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25735,9 +25735,9 @@
       "n": "AS Rupensia Lusitanos Larochette",
       "c": 500068
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 9,
+     "as": 4,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Mersch, synth.)"
     },
