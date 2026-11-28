@@ -341,7 +341,7 @@ footer{text-align:center;font-size:13px;color:var(--leise);padding:0 14px 30px}
 
 <script>
 "use strict";
-const FASSUNG = "2026-11-28 d";
+const FASSUNG = "2026-11-28 e";
 const TZ = "Europe/Luxembourg";
 const KEINE_ERG = ["U7", "U9", "U11", "WU11"];
 const MERK = "fcjj_v1_";
@@ -1291,7 +1291,9 @@ function seErgAnwenden() {
         && Math.abs(Date.parse(x.start) - Date.parse(sp.d)) <= 90 * 60e3 && woerter(/junglinster/i.test(x.links) ? x.rechts : x.links).some(w => g.includes(w)));
       if (!e) continue;
       const wirTore = /junglinster/i.test(e.links) ? e.tl : e.tr, ihreTore = /junglinster/i.test(e.links) ? e.tr : e.tl;
-      sp.hs = wirH ? wirTore : ihreTore; sp.as = wirH ? ihreTore : wirTore; sp.gespielt = true; sp.seErg = true;
+      // „gespielt“ erst ab dem Folgetag: am Spieltag bleibt das Spiel „heute“, damit Live-Kasten und Spieltag-Kasten bleiben (28.11.2026)
+      sp.hs = wirH ? wirTore : ihreTore; sp.as = wirH ? ihreTore : wirTore; sp.seErg = true;
+      if (tagKey(new Date(sp.d)) < tagKey(new Date())) sp.gespielt = true;
     }
   }
 }
@@ -1321,6 +1323,9 @@ const SE_AKTION = {
   football_shot: ["🥅", { de: "Torschuss", en: "Shot", fr: "Tir" }],
   football_shot_on_target: ["🥅", { de: "Schuss aufs Tor", en: "Shot on target", fr: "Tir cadré" }],
   football_save: ["🧤", { de: "Parade", en: "Save", fr: "Arrêt" }],
+  football_shot_off_target: ["🎯", { de: "Schuss neben das Tor", en: "Shot off target", fr: "Tir non cadré" }],
+  football_post: ["🥅", { de: "Pfosten/Latte", en: "Hit the woodwork", fr: "Poteau/transversale" }],
+  period_end: ["⏸️", { de: "Ende der Spielzeit", en: "End of period", fr: "Fin de période" }],
   football_corner: ["🚩", { de: "Ecke", en: "Corner", fr: "Corner" }],
   football_offside: ["🚩", { de: "Abseits", en: "Offside", fr: "Hors-jeu" }],
   football_foul: ["⚠️", { de: "Foul", en: "Foul", fr: "Faute" }],
