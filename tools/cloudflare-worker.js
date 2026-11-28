@@ -411,7 +411,7 @@ export async function absagen(req, env) {
 
 // ---------------------------------------------------------------- Freitags-Mail: offene Buvette-Schichten (vom Verein, 28.11.2026)
 // WhatsApp erlaubt kein automatisches Posten in Gruppen. Deshalb kommt jeden Freitag um 20:00 eine Mail an BUVETTE_MAIL mit
-// der fertigen Nachricht und einem Knopf, der WhatsApp mit dem Text öffnet (Gruppe wählen, senden). Zeitraum: nächste 7 Tage.
+// der fertigen Nachricht und einem Knopf, der WhatsApp mit dem Text öffnet (Gruppe wählen, senden). Zeitraum: laufende Woche Mo–So.
 const APP_URL = "https://fcjeunessejunglinster.github.io/fcjj/";
 export function buvWhatsappText(offen) {
   const z = (d, o) => new Date(d).toLocaleString("fr-FR", { timeZone: "Europe/Luxembourg", ...o });
@@ -426,13 +426,16 @@ async function buvFreitagsMail(env, sofort = false) {
     await env.PUSH.put(merkKey, "1", { expirationTtl: 3 * 86400 });
   }
   const r = await fetch(DATEN_URL, { cf: { cacheTtl: 300, cacheEverything: true } }); if (!r.ok) return;
-  const jetzt = Date.now(), alle = buvetteSchichten(await r.json(), jetzt).filter(x => x.von < jetzt + 7 * 864e5);
+  // Immer die laufende Woche Montag–Sonntag (vom Verein, 28.11.2026), wie im Reiter „Buvette Help“.
+  const jetzt = Date.now(), wt = ortszeit(new Date(jetzt)).tag || 7;
+  const woche = new Set(Array.from({ length: 7 }, (_, i) => lxTag(new Date(jetzt + (i - (wt - 1)) * 864e5 + 3600e3 * 2))));
+  const alle = buvetteSchichten(await r.json(), jetzt).filter(x => woche.has(lxTag(new Date(x.von))));
   const offen = [];
   for (const x of alle) { const n = (await bLaden(env, x.id))?.leute?.length || 0, max = bMax(x.id); if (n < max) offen.push({ ...x, n, max }); }
-  if (!offen.length) { await buvMail(env, "Buvette: alle Schichten der nächsten 7 Tage sind besetzt 🎉", ["Keine offenen Schichten – nichts zu posten."]); return; }
+  if (!offen.length) { await buvMail(env, "Buvette: alle Schichten dieser Woche sind besetzt 🎉", ["Keine offenen Schichten – nichts zu posten."]); return; }
   const text = buvWhatsappText(offen), wa = "https://wa.me/?text=" + encodeURIComponent(text);
   await buvMail(env, `Buvette: ${offen.length} offene Schicht${offen.length > 1 ? "en" : ""} – Nachricht für WhatsApp`, [
-    `Hier die offenen Buvette-Schichten der nächsten 7 Tage. Auf dem Handy auf den Knopf tippen, die Gruppe „FC Jeunesse Junglinster Parents“ wählen und senden:`,
+    `Hier die offenen Buvette-Schichten dieser Woche (Montag–Sonntag). Auf dem Handy auf den Knopf tippen, die Gruppe „FC Jeunesse Junglinster Parents“ wählen und senden:`,
     `<a href="${wa}" style="display:inline-block;background:#1f8f4e;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700">💬 In WhatsApp öffnen</a>`,
     `<pre style="white-space:pre-wrap;font:14px system-ui,sans-serif;background:#f4f4f4;padding:12px;border-radius:8px">${htmlEsc(text)}</pre>`]);
 }
