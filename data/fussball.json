@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T16:14:46.996Z",
+ "stand": "2026-11-28T16:48:23.693Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -13617,7 +13617,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Munsbach (synth.)"
     },
@@ -14357,7 +14357,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Munsbach (synth.)"
     },
@@ -24202,9 +24202,9 @@
       "n": "AS Red Black Luxembourg II",
       "c": 1003709
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 2,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Berbourg, synth.)"
     },
@@ -24988,9 +24988,9 @@
       "n": "ENT Biwer/Berbourg/UMW I",
       "c": 500013
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
     },
