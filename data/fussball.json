@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T17:48:21.375Z",
+ "stand": "2026-11-28T18:18:50.944Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -11336,7 +11336,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
     },
@@ -23097,6 +23097,18 @@
    "tabelle": [
     {
      "pl": 1,
+     "id": 45382,
+     "n": "ENT Walferdange/Lintgen/Steinsel",
+     "sp": 2,
+     "s": 2,
+     "u": 0,
+     "nl": 0,
+     "t": 11,
+     "g": 2,
+     "pkt": 6
+    },
+    {
+     "pl": 2,
      "id": 46225,
      "n": "FC Lorentzweiler",
      "sp": 2,
@@ -23108,28 +23120,16 @@
      "pkt": 6
     },
     {
-     "pl": 2,
+     "pl": 3,
      "id": 44732,
      "n": "Jeunesse Junglinster",
-     "sp": 2,
+     "sp": 3,
      "s": 1,
      "u": 1,
-     "nl": 0,
+     "nl": 1,
      "t": 5,
-     "g": 3,
+     "g": 8,
      "pkt": 4
-    },
-    {
-     "pl": 3,
-     "id": 45382,
-     "n": "ENT Walferdange/Lintgen/Steinsel",
-     "sp": 1,
-     "s": 1,
-     "u": 0,
-     "nl": 0,
-     "t": 6,
-     "g": 2,
-     "pkt": 3
     },
     {
      "pl": 4,
@@ -23998,13 +23998,13 @@
      "pl": 1,
      "id": 46398,
      "n": "AS Red Black Luxembourg II",
-     "sp": 2,
-     "s": 2,
+     "sp": 3,
+     "s": 3,
      "u": 0,
      "nl": 0,
-     "t": 7,
-     "g": 3,
-     "pkt": 6
+     "t": 9,
+     "g": 4,
+     "pkt": 9
     },
     {
      "pl": 2,
@@ -24058,12 +24058,12 @@
      "pl": 6,
      "id": 46355,
      "n": "ENT Biwer/Berbourg/UMW",
-     "sp": 2,
+     "sp": 3,
      "s": 0,
      "u": 1,
-     "nl": 1,
-     "t": 2,
-     "g": 4,
+     "nl": 2,
+     "t": 3,
+     "g": 6,
      "pkt": 1
     }
    ],
@@ -24762,50 +24762,50 @@
    "tabelle": [
     {
      "pl": 1,
-     "id": 46353,
-     "n": "ENT Biwer/Berbourg/UMW I",
-     "sp": 2,
+     "id": 44738,
+     "n": "Jeunesse Junglinster I",
+     "sp": 3,
      "s": 2,
-     "u": 0,
+     "u": 1,
      "nl": 0,
-     "t": 4,
-     "g": 1,
-     "pkt": 6
+     "t": 14,
+     "g": 4,
+     "pkt": 7
     },
     {
      "pl": 2,
-     "id": 44738,
-     "n": "Jeunesse Junglinster I",
-     "sp": 2,
-     "s": 1,
-     "u": 1,
-     "nl": 0,
-     "t": 10,
-     "g": 3,
-     "pkt": 4
+     "id": 46353,
+     "n": "ENT Biwer/Berbourg/UMW I",
+     "sp": 3,
+     "s": 2,
+     "u": 0,
+     "nl": 1,
+     "t": 5,
+     "g": 5,
+     "pkt": 6
     },
     {
      "pl": 3,
      "id": 46022,
      "n": "Union Remich/Bous I",
-     "sp": 2,
-     "s": 1,
+     "sp": 3,
+     "s": 2,
      "u": 0,
      "nl": 1,
-     "t": 5,
-     "g": 9,
-     "pkt": 3
+     "t": 9,
+     "g": 12,
+     "pkt": 6
     },
     {
      "pl": 4,
      "id": 45396,
      "n": "FC Koeppchen Wormeldange",
-     "sp": 2,
+     "sp": 3,
      "s": 0,
      "u": 2,
-     "nl": 0,
-     "t": 1,
-     "g": 1,
+     "nl": 1,
+     "t": 4,
+     "g": 5,
      "pkt": 2
     },
     {
@@ -25008,9 +25008,9 @@
       "n": "Union Remich/Bous I",
       "c": 1000426
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 4,
+     "gespielt": true,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
     },
@@ -25529,6 +25529,18 @@
    "tabelle": [
     {
      "pl": 1,
+     "id": 46216,
+     "n": "FC Lorentzweiler II",
+     "sp": 3,
+     "s": 3,
+     "u": 0,
+     "nl": 0,
+     "t": 33,
+     "g": 3,
+     "pkt": 9
+    },
+    {
+     "pl": 2,
      "id": 45596,
      "n": "Marisca Mersch II",
      "sp": 3,
@@ -25538,18 +25550,6 @@
      "t": 25,
      "g": 6,
      "pkt": 9
-    },
-    {
-     "pl": 2,
-     "id": 46216,
-     "n": "FC Lorentzweiler II",
-     "sp": 2,
-     "s": 2,
-     "u": 0,
-     "nl": 0,
-     "t": 21,
-     "g": 3,
-     "pkt": 6
     },
     {
      "pl": 3,
@@ -25577,18 +25577,6 @@
     },
     {
      "pl": 5,
-     "id": 46179,
-     "n": "Blo-Wäiss Medernach II",
-     "sp": 2,
-     "s": 0,
-     "u": 0,
-     "nl": 2,
-     "t": 1,
-     "g": 19,
-     "pkt": 0
-    },
-    {
-     "pl": 6,
      "id": 44636,
      "n": "Minerva Lintgen",
      "sp": 2,
@@ -25597,6 +25585,18 @@
      "nl": 2,
      "t": 4,
      "g": 24,
+     "pkt": 0
+    },
+    {
+     "pl": 6,
+     "id": 46179,
+     "n": "Blo-Wäiss Medernach II",
+     "sp": 3,
+     "s": 0,
+     "u": 0,
+     "nl": 3,
+     "t": 1,
+     "g": 31,
      "pkt": 0
     }
    ],
@@ -25775,9 +25775,9 @@
       "n": "Blo-Wäiss Medernach II",
       "c": 500077
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 12,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Lorentzweiler, synth.)"
     },
@@ -25914,28 +25914,16 @@
      "pl": 1,
      "id": 44703,
      "n": "US Berdorf-Consdorf 01",
-     "sp": 2,
-     "s": 2,
+     "sp": 3,
+     "s": 3,
      "u": 0,
      "nl": 0,
-     "t": 14,
-     "g": 5,
-     "pkt": 6
+     "t": 18,
+     "g": 8,
+     "pkt": 9
     },
     {
      "pl": 2,
-     "id": 44757,
-     "n": "Victoria Rosport II",
-     "sp": 2,
-     "s": 1,
-     "u": 0,
-     "nl": 1,
-     "t": 10,
-     "g": 11,
-     "pkt": 3
-    },
-    {
-     "pl": 3,
      "id": 46761,
      "n": "ENT UMW/Biwer/Berbourg III",
      "sp": 2,
@@ -25944,6 +25932,18 @@
      "nl": 1,
      "t": 8,
      "g": 10,
+     "pkt": 3
+    },
+    {
+     "pl": 3,
+     "id": 44757,
+     "n": "Victoria Rosport II",
+     "sp": 3,
+     "s": 1,
+     "u": 0,
+     "nl": 2,
+     "t": 13,
+     "g": 15,
      "pkt": 3
     },
     {
