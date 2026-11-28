@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T14:48:45.496Z",
+ "stand": "2026-11-28T16:14:46.996Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25159,16 +25159,28 @@
      "pl": 2,
      "id": 46367,
      "n": "ENT UMW/Berbourg/Biwer II",
-     "sp": 2,
+     "sp": 3,
      "s": 2,
      "u": 0,
-     "nl": 0,
-     "t": 14,
-     "g": 2,
+     "nl": 1,
+     "t": 15,
+     "g": 4,
      "pkt": 6
     },
     {
      "pl": 3,
+     "id": 44739,
+     "n": "Jeunesse Junglinster II",
+     "sp": 3,
+     "s": 2,
+     "u": 0,
+     "nl": 1,
+     "t": 6,
+     "g": 4,
+     "pkt": 6
+    },
+    {
+     "pl": 4,
      "id": 46201,
      "n": "US Moutfort-Medingen",
      "sp": 3,
@@ -25177,18 +25189,6 @@
      "nl": 2,
      "t": 14,
      "g": 9,
-     "pkt": 3
-    },
-    {
-     "pl": 4,
-     "id": 44739,
-     "n": "Jeunesse Junglinster II",
-     "sp": 2,
-     "s": 1,
-     "u": 0,
-     "nl": 1,
-     "t": 4,
-     "g": 3,
      "pkt": 3
     },
     {
@@ -25529,6 +25529,18 @@
    "tabelle": [
     {
      "pl": 1,
+     "id": 45596,
+     "n": "Marisca Mersch II",
+     "sp": 3,
+     "s": 3,
+     "u": 0,
+     "nl": 0,
+     "t": 25,
+     "g": 6,
+     "pkt": 9
+    },
+    {
+     "pl": 2,
      "id": 46216,
      "n": "FC Lorentzweiler II",
      "sp": 2,
@@ -25540,31 +25552,7 @@
      "pkt": 6
     },
     {
-     "pl": 2,
-     "id": 45596,
-     "n": "Marisca Mersch II",
-     "sp": 2,
-     "s": 2,
-     "u": 0,
-     "nl": 0,
-     "t": 16,
-     "g": 2,
-     "pkt": 6
-    },
-    {
      "pl": 3,
-     "id": 46116,
-     "n": "AS Rupensia Lusitanos Larochette",
-     "sp": 2,
-     "s": 1,
-     "u": 0,
-     "nl": 1,
-     "t": 15,
-     "g": 10,
-     "pkt": 3
-    },
-    {
-     "pl": 4,
      "id": 44737,
      "n": "Jeunesse Junglinster III",
      "sp": 2,
@@ -25573,6 +25561,18 @@
      "nl": 1,
      "t": 10,
      "g": 9,
+     "pkt": 3
+    },
+    {
+     "pl": 4,
+     "id": 46116,
+     "n": "AS Rupensia Lusitanos Larochette",
+     "sp": 3,
+     "s": 1,
+     "u": 0,
+     "nl": 2,
+     "t": 19,
+     "g": 19,
      "pkt": 3
     },
     {
