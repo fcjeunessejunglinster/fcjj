@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T22:32:36.281Z",
+ "stand": "2026-11-29T03:16:47.820Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -24393,13 +24393,13 @@
      "pl": 2,
      "id": 44735,
      "n": "Jeunesse Junglinster II",
-     "sp": 2,
+     "sp": 3,
      "s": 2,
-     "u": 0,
+     "u": 1,
      "nl": 0,
-     "t": 11,
-     "g": 1,
-     "pkt": 6
+     "t": 12,
+     "g": 2,
+     "pkt": 7
     },
     {
      "pl": 3,
@@ -24417,13 +24417,13 @@
      "pl": 4,
      "id": 45290,
      "n": "ENT Lintgen/Walferdange/Steinsel II",
-     "sp": 2,
+     "sp": 3,
      "s": 0,
-     "u": 0,
+     "u": 1,
      "nl": 2,
-     "t": 5,
-     "g": 16,
-     "pkt": 0
+     "t": 6,
+     "g": 17,
+     "pkt": 1
     },
     {
      "pl": 5,
@@ -24625,9 +24625,9 @@
       "n": "Jeunesse Junglinster II",
       "c": 500062
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Henri Bausch (Steinsel, synth.)"
     },
@@ -26611,7 +26611,7 @@
   }
  },
  "kategorien": {
-  "tag": "2026-11-28",
+  "tag": "2026-11-29",
   "saison": "20262027",
   "ids": {
    "1": "SEN",
