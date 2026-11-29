@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T15:48:41.180Z",
+ "stand": "2026-11-29T16:18:31.169Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -22337,7 +22337,7 @@
      "s": 3,
      "u": 0,
      "nl": 0,
-     "t": 31,
+     "t": 30,
      "g": 2,
      "pkt": 9
     },
@@ -22362,32 +22362,32 @@
      "u": 0,
      "nl": 1,
      "t": 9,
-     "g": 9,
+     "g": 8,
      "pkt": 6
     },
     {
      "pl": 4,
      "id": 46426,
      "n": "F91 Dudelange I",
-     "sp": 2,
+     "sp": 3,
      "s": 1,
      "u": 0,
-     "nl": 1,
-     "t": 1,
-     "g": 1,
+     "nl": 2,
+     "t": 3,
+     "g": 5,
      "pkt": 3
     },
     {
      "pl": 5,
      "id": 45153,
      "n": "Jeunesse Junglinster",
-     "sp": 2,
-     "s": 0,
+     "sp": 3,
+     "s": 1,
      "u": 0,
      "nl": 2,
-     "t": 3,
-     "g": 10,
-     "pkt": 0
+     "t": 7,
+     "g": 12,
+     "pkt": 3
     },
     {
      "pl": 6,
@@ -22557,9 +22557,9 @@
       "n": "F91 Dudelange I",
       "c": 500030
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 2,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
     },
@@ -23613,6 +23613,18 @@
    "tabelle": [
     {
      "pl": 1,
+     "id": 44963,
+     "n": "Alliance Äischdall Hobscheid-Eischen",
+     "sp": 3,
+     "s": 3,
+     "u": 0,
+     "nl": 0,
+     "t": 23,
+     "g": 6,
+     "pkt": 9
+    },
+    {
+     "pl": 2,
      "id": 46231,
      "n": "Avenir Beggen",
      "sp": 2,
@@ -23624,27 +23636,15 @@
      "pkt": 6
     },
     {
-     "pl": 2,
-     "id": 44963,
-     "n": "Alliance Äischdall Hobscheid-Eischen",
-     "sp": 2,
-     "s": 2,
-     "u": 0,
-     "nl": 0,
-     "t": 18,
-     "g": 6,
-     "pkt": 6
-    },
-    {
      "pl": 3,
      "id": 44742,
      "n": "Jeunesse Junglinster",
-     "sp": 2,
+     "sp": 3,
      "s": 1,
      "u": 1,
-     "nl": 0,
+     "nl": 1,
      "t": 5,
-     "g": 3,
+     "g": 8,
      "pkt": 4
     },
     {
