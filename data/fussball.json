@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T17:18:17.495Z",
+ "stand": "2026-11-29T17:48:20.543Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -2151,9 +2151,9 @@
       "n": "FC Ehlerange",
       "c": 500034
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 2,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain rue de la Gare (Clemency)"
     },
@@ -2171,9 +2171,9 @@
       "n": "US Sandweiler",
       "c": 500105
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Kierlingerstrooss (Dalheim)"
     },
@@ -2211,9 +2211,9 @@
       "n": "US Berdorf-Consdorf 01",
       "c": 1000026
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade des Mineurs (Lasauvage)"
     },
