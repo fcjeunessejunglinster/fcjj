@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T12:48:20.542Z",
+ "stand": "2026-11-29T13:03:10.617Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -22577,9 +22577,9 @@
       "n": "Atert Bissen",
       "c": 500012
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 8,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Hollerich (synth.)"
     },
