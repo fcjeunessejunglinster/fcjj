@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T12:18:53.919Z",
+ "stand": "2026-11-29T12:48:20.542Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -22537,9 +22537,9 @@
       "n": "ENT Steinsel/Walferdange",
       "c": 500113
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 15,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Prince Jean (Luxembourg, synth.)"
     },
@@ -22920,9 +22920,9 @@
       "n": "US Sandweiler",
       "c": 500105
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 5,
+     "as": 5,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Munsbach (synth.)"
     },
@@ -23819,9 +23819,9 @@
       "n": "FC Mamer 32 II",
       "c": 500076
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain rue de Mersch (Kopstal)"
     },
