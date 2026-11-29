@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T16:18:31.169Z",
+ "stand": "2026-11-29T16:48:34.329Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -2131,9 +2131,9 @@
       "n": "CS Oberkorn",
       "c": 500090
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Demy Steichen (Steinfort)"
     },
