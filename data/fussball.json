@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T03:16:47.820Z",
+ "stand": "2026-11-29T08:18:29.757Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -11116,7 +11116,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Berbourg, synth.)"
     },
@@ -11176,7 +11176,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Grevenmacher, synth.)"
     },
