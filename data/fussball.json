@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T03:44:34.028Z",
+ "stand": "2026-11-30T11:18:32.787Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -13777,7 +13777,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Berbourg, synth.)"
     },
@@ -13837,7 +13837,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain au Parc (Mertert, synth.)"
     },
@@ -14177,7 +14177,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Munsbach (synth.)"
     },
@@ -14257,7 +14257,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Breil (Echternach, synth.)"
     },
@@ -22940,9 +22940,9 @@
       "n": "Avenir Beggen",
       "c": 500005
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 9,
+     "as": 7,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Jos Durbach (Bous, synth.)"
     },
@@ -23859,10 +23859,11 @@
       "n": "Avenir Beggen",
       "c": 500005
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
+     "hs": 0,
+     "as": 3,
+     "gespielt": true,
+     "forfait": true,
+     "bem": "FF",
      "ort": "Terrain 2 (Kehlen, synth.)"
     },
     {
