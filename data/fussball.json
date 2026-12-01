@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T06:04:53.681Z",
+ "stand": "2026-12-01T11:12:45.659Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -2191,9 +2191,9 @@
       "n": "Alliance Äischdall Hobscheid-Eischen",
       "c": 1000281
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 1 (Junglinster)"
     },
