@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T17:18:44.153Z",
+ "stand": "2026-12-01T21:18:34.861Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -23376,9 +23376,9 @@
       "n": "FC Wiltz 71",
       "c": 500124
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 5,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain In Bertzent (Niederfeulen, synth.)"
     },
@@ -23416,9 +23416,9 @@
       "n": "ENT Biwer/Berbourg/UMW",
       "c": 500013
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 7,
+     "as": 4,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Lorentzweiler, synth.)"
     },
