@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T21:18:34.861Z",
+ "stand": "2026-12-01T22:18:54.221Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -23099,40 +23099,52 @@
      "pl": 1,
      "id": 46225,
      "n": "FC Lorentzweiler",
-     "sp": 3,
-     "s": 3,
+     "sp": 4,
+     "s": 4,
      "u": 0,
      "nl": 0,
-     "t": 14,
-     "g": 4,
-     "pkt": 9
+     "t": 21,
+     "g": 8,
+     "pkt": 12
     },
     {
      "pl": 2,
      "id": 45382,
      "n": "ENT Walferdange/Lintgen/Steinsel",
-     "sp": 2,
-     "s": 2,
+     "sp": 3,
+     "s": 3,
      "u": 0,
      "nl": 0,
-     "t": 11,
-     "g": 2,
-     "pkt": 6
+     "t": 17,
+     "g": 5,
+     "pkt": 9
     },
     {
      "pl": 3,
-     "id": 46357,
-     "n": "ENT Biwer/Berbourg/UMW",
-     "sp": 2,
-     "s": 1,
-     "u": 1,
-     "nl": 0,
-     "t": 9,
-     "g": 6,
-     "pkt": 4
+     "id": 45920,
+     "n": "FC Wiltz 71",
+     "sp": 4,
+     "s": 2,
+     "u": 0,
+     "nl": 2,
+     "t": 11,
+     "g": 10,
+     "pkt": 6
     },
     {
      "pl": 4,
+     "id": 46357,
+     "n": "ENT Biwer/Berbourg/UMW",
+     "sp": 3,
+     "s": 1,
+     "u": 1,
+     "nl": 1,
+     "t": 13,
+     "g": 13,
+     "pkt": 4
+    },
+    {
+     "pl": 5,
      "id": 44732,
      "n": "Jeunesse Junglinster",
      "sp": 3,
@@ -23144,39 +23156,27 @@
      "pkt": 4
     },
     {
-     "pl": 5,
-     "id": 45920,
-     "n": "FC Wiltz 71",
-     "sp": 3,
-     "s": 1,
-     "u": 0,
-     "nl": 2,
-     "t": 6,
-     "g": 8,
-     "pkt": 3
-    },
-    {
      "pl": 6,
      "id": 46518,
      "n": "ENT Feulen/Grevels/Heiderscheid",
-     "sp": 2,
+     "sp": 3,
      "s": 0,
      "u": 0,
-     "nl": 2,
-     "t": 2,
-     "g": 9,
+     "nl": 3,
+     "t": 4,
+     "g": 14,
      "pkt": 0
     },
     {
      "pl": 7,
      "id": 46746,
      "n": "ENT Schieren/Colmarberg/Erpeldange II",
-     "sp": 3,
+     "sp": 4,
      "s": 0,
      "u": 0,
-     "nl": 3,
-     "t": 7,
-     "g": 17,
+     "nl": 4,
+     "t": 10,
+     "g": 23,
      "pkt": 0
     }
    ],
