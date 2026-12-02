@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T22:18:54.221Z",
+ "stand": "2026-12-02T02:10:46.938Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -4276,6 +4276,18 @@
     },
     {
      "pl": 5,
+     "id": 45428,
+     "n": "ENT Berbourg/UMW I",
+     "sp": 9,
+     "s": 5,
+     "u": 0,
+     "nl": 4,
+     "t": 39,
+     "g": 34,
+     "pkt": 15
+    },
+    {
+     "pl": 6,
      "id": 44722,
      "n": "Jeunesse Junglinster",
      "sp": 8,
@@ -4287,27 +4299,15 @@
      "pkt": 14
     },
     {
-     "pl": 6,
-     "id": 45428,
-     "n": "ENT Berbourg/UMW I",
-     "sp": 8,
-     "s": 4,
-     "u": 0,
-     "nl": 4,
-     "t": 31,
-     "g": 31,
-     "pkt": 12
-    },
-    {
      "pl": 7,
      "id": 46463,
      "n": "Young Boys Diekirch",
-     "sp": 8,
+     "sp": 9,
      "s": 3,
      "u": 1,
-     "nl": 4,
-     "t": 30,
-     "g": 20,
+     "nl": 5,
+     "t": 33,
+     "g": 28,
      "pkt": 10
     },
     {
@@ -5407,9 +5407,9 @@
       "n": "Young Boys Diekirch",
       "c": 500027
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 8,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Berbourg, synth.)"
     },
@@ -23396,9 +23396,9 @@
       "n": "ENT Walferdange/Lintgen/Steinsel",
       "c": 500119
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 6,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Schieren, synth.)"
     },
@@ -26612,7 +26612,7 @@
   }
  },
  "kategorien": {
-  "tag": "2026-12-01",
+  "tag": "2026-12-02",
   "saison": "20262027",
   "ids": {
    "1": "SEN",
