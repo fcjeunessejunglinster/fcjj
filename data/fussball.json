@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02T02:10:46.938Z",
+ "stand": "2026-12-02T11:18:24.435Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -5233,6 +5233,26 @@
      "ort": "Terrain 2 (Mersch, synth.)"
     },
     {
+     "id": 1012086,
+     "d": "2026-11-23T00:00:01+01:00",
+     "tag": 8,
+     "h": {
+      "id": 46512,
+      "n": "US Feulen",
+      "c": 500044
+     },
+     "a": {
+      "id": 44652,
+      "n": "Jeunesse Useldange",
+      "c": 500117
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain In Bertzent (Niederfeulen, synth.)"
+    },
+    {
      "id": 1012081,
      "d": "2026-11-23T20:00:00+01:00",
      "tag": 8,
@@ -5251,26 +5271,6 @@
      "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Weidingen)"
-    },
-    {
-     "id": 1012086,
-     "d": "2026-11-23T20:00:00+01:00",
-     "tag": 8,
-     "h": {
-      "id": 46512,
-      "n": "US Feulen",
-      "c": 500044
-     },
-     "a": {
-      "id": 44652,
-      "n": "Jeunesse Useldange",
-      "c": 500117
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain In Bertzent (Niederfeulen, synth.)"
     },
     {
      "id": 1012085,
@@ -11316,7 +11316,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Munsbach (synth.)"
     },
@@ -13587,7 +13587,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Stegen, synth.)"
     }
@@ -14867,7 +14867,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Munsbach (synth.)"
     },
@@ -15047,7 +15047,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Munsbach (synth.)"
     }
