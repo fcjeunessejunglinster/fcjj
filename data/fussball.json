@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03T17:18:32.377Z",
+ "stand": "2026-12-03T18:18:50.157Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -22900,9 +22900,9 @@
       "n": "US Sandweiler",
       "c": 500105
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 5,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Beggen, synth.)"
     },
