@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03T11:19:02.591Z",
+ "stand": "2026-12-03T17:18:32.377Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -24416,6 +24416,18 @@
     },
     {
      "pl": 4,
+     "id": 46268,
+     "n": "ENT Canach/Mensdorf/Munsbach II",
+     "sp": 3,
+     "s": 1,
+     "u": 0,
+     "nl": 2,
+     "t": 7,
+     "g": 19,
+     "pkt": 3
+    },
+    {
+     "pl": 5,
      "id": 45290,
      "n": "ENT Lintgen/Walferdange/Steinsel II",
      "sp": 3,
@@ -24427,27 +24439,15 @@
      "pkt": 1
     },
     {
-     "pl": 5,
+     "pl": 6,
      "id": 46758,
      "n": "ENT Ënnersauer-Mëllerdall II",
-     "sp": 2,
+     "sp": 3,
      "s": 0,
      "u": 0,
-     "nl": 2,
+     "nl": 3,
      "t": 0,
-     "g": 14,
-     "pkt": 0
-    },
-    {
-     "pl": 6,
-     "id": 46268,
-     "n": "ENT Canach/Mensdorf/Munsbach II",
-     "sp": 2,
-     "s": 0,
-     "u": 0,
-     "nl": 2,
-     "t": 4,
-     "g": 19,
+     "g": 17,
      "pkt": 0
     }
    ],
@@ -25195,26 +25195,26 @@
     },
     {
      "pl": 5,
-     "id": 46169,
-     "n": "Alisontia Steinsel II",
+     "id": 45374,
+     "n": "Résidence Walferdange II",
      "sp": 3,
      "s": 1,
      "u": 0,
      "nl": 2,
-     "t": 10,
-     "g": 29,
+     "t": 6,
+     "g": 7,
      "pkt": 3
     },
     {
      "pl": 6,
-     "id": 45374,
-     "n": "Résidence Walferdange II",
+     "id": 46169,
+     "n": "Alisontia Steinsel II",
      "sp": 3,
      "s": 0,
      "u": 0,
      "nl": 3,
-     "t": 9,
-     "g": 14,
+     "t": 3,
+     "g": 26,
      "pkt": 0
     }
    ],
@@ -25354,10 +25354,11 @@
       "n": "Alisontia Steinsel II",
       "c": 500113
      },
-     "hs": 6,
-     "as": 7,
+     "hs": 3,
+     "as": 0,
      "gespielt": true,
-     "forfait": false,
+     "forfait": true,
+     "bem": "FF",
      "ort": "Terrain 2 (Walferdange, synth.)"
     },
     {
