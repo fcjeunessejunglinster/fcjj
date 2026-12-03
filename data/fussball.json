@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03T06:05:08.036Z",
+ "stand": "2026-12-03T11:19:02.591Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -14607,7 +14607,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Christnach, synth)"
     },
@@ -24586,10 +24586,11 @@
       "n": "ENT Ënnersauer-Mëllerdall II",
       "c": 500103
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
+     "hs": 3,
+     "as": 0,
+     "gespielt": true,
+     "forfait": true,
+     "bem": "FF",
      "ort": "Terrain 2 (Canach, synth.)"
     },
     {
