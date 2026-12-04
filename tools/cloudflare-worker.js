@@ -285,9 +285,14 @@ async function buvMail(env, betreff, zeilen) {
       headers: { authorization: `Bearer ${env.RESEND_API_KEY}`, "content-type": "application/json" },
       body: JSON.stringify({ from: env.RESEND_FROM || "FCJJ Buvette <onboarding@resend.dev>", to: [env.BUVETTE_MAIL || BUVETTE_MAIL], subject: betreff,
         html: `<div style="font:15px system-ui,sans-serif">${zeilen.map(z => `<p style="margin:0 0 8px">${z}</p>`).join("")}</div>` }) });
-    if (!r.ok) console.log("Resend", r.status, (await r.text()).slice(0, 200));
-  } catch (e) { console.log("Resend", e.message); }
+    const antwort = (await r.text()).slice(0, 300);
+    if (!r.ok) console.log("Resend", r.status, antwort);
+    await buvMailMerken(env, { ok: r.ok, status: r.status, antwort, betreff });
+    return { ok: r.ok, status: r.status, antwort };
+  } catch (e) { console.log("Resend", e.message); await buvMailMerken(env, { ok: false, status: 0, antwort: e.message, betreff }); return { ok: false, status: 0, antwort: e.message }; }
 }
+// Ergebnis der letzten Mail merken (vom Verein, 04.12.2026: Mails kamen nicht mehr an) → Statusseite und /buvette/mailtest
+async function buvMailMerken(env, x) { try { await env.PUSH?.put("buvmail:letzte", JSON.stringify({ ...x, t: new Date().toISOString() }), { expirationTtl: 90 * 86400 }); } catch (e) {} }
 const schichtText = sp => {
   const z = (d, o) => new Date(d).toLocaleString("de-DE", { timeZone: "Europe/Luxembourg", ...o });
   return `${z(sp.von, { weekday: "short", day: "numeric", month: "numeric" })} ${z(sp.von, { hour: "2-digit", minute: "2-digit" })}–${z(sp.bis, { hour: "2-digit", minute: "2-digit" })}`;
@@ -486,6 +491,14 @@ export default {
     if (new URL(req.url).pathname === "/frage") return chat(req, env);
     const pfad = new URL(req.url).pathname;
     // Mail mit den offenen Schichten sofort schicken: /buvette/mail?key=<BUVETTE_KEY> (vom Verein, 28.11.2026)
+    if (pfad === "/buvette/mailtest") {   // Testmail, zeigt die Antwort von Resend direkt an
+      const u = new URL(req.url);
+      if (!env.BUVETTE_KEY || u.searchParams.get("key") !== env.BUVETTE_KEY) return new Response("Kein Zugang.", { status: 403, headers: { "content-type": "text/plain; charset=utf-8" } });
+      if (!env.RESEND_API_KEY) return new Response("RESEND_API_KEY fehlt im Worker (Settings → Variables and Secrets).", { headers: { "content-type": "text/plain; charset=utf-8" } });
+      const x = await buvMail(env, "Buvette: Testmail aus der FCJJ-App", ["Wenn diese Mail ankommt, funktioniert der Versand. ✓"]);
+      return new Response(x.ok ? `Testmail an ${env.BUVETTE_MAIL || BUVETTE_MAIL} verschickt ✓ (auch im Spam-Ordner nachsehen)\n\nResend: ${x.antwort}`
+        : `Testmail NICHT verschickt ✗\n\nResend-Fehler ${x.status}: ${x.antwort}`, { headers: { "content-type": "text/plain; charset=utf-8" } });
+    }
     if (pfad === "/buvette/mail") {
       const u = new URL(req.url);
       if (!env.BUVETTE_KEY || u.searchParams.get("key") !== env.BUVETTE_KEY) return new Response("Kein Zugang.", { status: 403, headers: { "content-type": "text/plain; charset=utf-8" } });
@@ -501,7 +514,7 @@ export default {
     let naechster = null;
     for (let t = Math.ceil(jetzt / 9e5) * 9e5, i = 0; i < 4 * 24 * 8; t += 9e5, i++) if (abrufFaellig(new Date(t))) { naechster = new Date(t); break; }
     const zeit = d => d.toLocaleString("de-DE", { timeZone: "Europe/Luxembourg", weekday: "short", day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit" });
-    return new Response(`FCJJ-App: Abruf-Anstoß, Chat und SportEasy-Live\n\nToken: ${env.GITHUB_TOKEN ? "vorhanden ✓" : "FEHLT ✗"}\nChat (ANTHROPIC_API_KEY): ${env.ANTHROPIC_API_KEY ? "vorhanden ✓" : "FEHLT ✗"}\nTageslimits (KV PUSH): ${env.PUSH ? "verbunden ✓" : "FEHLT ✗"}\nBuvette-Liste (BUVETTE_KEY): ${env.BUVETTE_KEY ? "vorhanden ✓" : "FEHLT ✗"}\nBuvette-Mails (RESEND_API_KEY): ${env.RESEND_API_KEY ? "vorhanden ✓" : "FEHLT ✗"}\nSportEasy-Live (SE_USER, SE_PASSWORD): ${env.SE_USER && env.SE_PASSWORD ? "vorhanden ✓" : "FEHLT ✗"}\nNächster Anstoß: ${naechster ? zeit(naechster) : "–"}\n`,
+    return new Response(`FCJJ-App: Abruf-Anstoß, Chat und SportEasy-Live\n\nToken: ${env.GITHUB_TOKEN ? "vorhanden ✓" : "FEHLT ✗"}\nChat (ANTHROPIC_API_KEY): ${env.ANTHROPIC_API_KEY ? "vorhanden ✓" : "FEHLT ✗"}\nTageslimits (KV PUSH): ${env.PUSH ? "verbunden ✓" : "FEHLT ✗"}\nBuvette-Liste (BUVETTE_KEY): ${env.BUVETTE_KEY ? "vorhanden ✓" : "FEHLT ✗"}\nBuvette-Mails (RESEND_API_KEY): ${env.RESEND_API_KEY ? "vorhanden ✓" : "FEHLT ✗"}\nLetzte Buvette-Mail: ${await (async () => { try { const m = JSON.parse(await env.PUSH.get("buvmail:letzte")); return m ? `${zeit(new Date(m.t))} ${m.ok ? "verschickt ✓" : `FEHLER ${m.status} ✗ ${m.antwort}`}` : "–"; } catch (e) { return "–"; } })()}\nSportEasy-Live (SE_USER, SE_PASSWORD): ${env.SE_USER && env.SE_PASSWORD ? "vorhanden ✓" : "FEHLT ✗"}\nNächster Anstoß: ${naechster ? zeit(naechster) : "–"}\n`,
       { headers: { "content-type": "text/plain; charset=utf-8" } });
   },
 };
