@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T06:04:54.701Z",
+ "stand": "2026-12-04T11:16:32.243Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -22740,12 +22740,12 @@
      "pl": 3,
      "id": 44729,
      "n": "Jeunesse Junglinster",
-     "sp": 2,
+     "sp": 3,
      "s": 1,
      "u": 1,
-     "nl": 0,
-     "t": 8,
-     "g": 3,
+     "nl": 1,
+     "t": 13,
+     "g": 11,
      "pkt": 4
     },
     {
@@ -22762,6 +22762,18 @@
     },
     {
      "pl": 5,
+     "id": 45771,
+     "n": "FC Blo-Wäiss Izeg",
+     "sp": 3,
+     "s": 1,
+     "u": 0,
+     "nl": 2,
+     "t": 8,
+     "g": 48,
+     "pkt": 3
+    },
+    {
+     "pl": 6,
      "id": 45389,
      "n": "ENT Wormeldange/Munsbach/Hostert",
      "sp": 3,
@@ -22771,18 +22783,6 @@
      "t": 6,
      "g": 27,
      "pkt": 1
-    },
-    {
-     "pl": 6,
-     "id": 45771,
-     "n": "FC Blo-Wäiss Izeg",
-     "sp": 2,
-     "s": 0,
-     "u": 0,
-     "nl": 2,
-     "t": 0,
-     "g": 43,
-     "pkt": 0
     }
    ],
    "spiele": [
@@ -22960,9 +22960,9 @@
       "n": "Jeunesse Junglinster",
       "c": 500062
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 8,
+     "as": 5,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Itzig, synth.)"
     },
@@ -23543,26 +23543,6 @@
      "ort": "Terrain 3 (Weidingen, synth.)"
     },
     {
-     "id": 3276071,
-     "d": "2026-12-15T19:30:00+01:00",
-     "tag": 7,
-     "h": {
-      "id": 46746,
-      "n": "ENT Schieren/Colmarberg/Erpeldange II",
-      "c": 500107
-     },
-     "a": {
-      "id": 46518,
-      "n": "ENT Feulen/Grevels/Heiderscheid",
-      "c": 500044
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain 2 (Schieren, synth.)"
-    },
-    {
      "id": 3276074,
      "d": "2026-12-15T19:30:00+01:00",
      "tag": 7,
@@ -23601,6 +23581,26 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
+    },
+    {
+     "id": 3276071,
+     "d": "2026-12-16T19:30:00+01:00",
+     "tag": 7,
+     "h": {
+      "id": 46746,
+      "n": "ENT Schieren/Colmarberg/Erpeldange II",
+      "c": 500107
+     },
+     "a": {
+      "id": 46518,
+      "n": "ENT Feulen/Grevels/Heiderscheid",
+      "c": 500044
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 2 (Schieren, synth.)"
     }
    ],
    "start": "2026-11-14T18:00:00+01:00"
@@ -25556,18 +25556,6 @@
     },
     {
      "pl": 3,
-     "id": 44737,
-     "n": "Jeunesse Junglinster III",
-     "sp": 2,
-     "s": 1,
-     "u": 0,
-     "nl": 1,
-     "t": 10,
-     "g": 9,
-     "pkt": 3
-    },
-    {
-     "pl": 4,
      "id": 46116,
      "n": "AS Rupensia Lusitanos Larochette",
      "sp": 3,
@@ -25579,16 +25567,28 @@
      "pkt": 3
     },
     {
+     "pl": 4,
+     "id": 44737,
+     "n": "Jeunesse Junglinster III",
+     "sp": 3,
+     "s": 1,
+     "u": 0,
+     "nl": 2,
+     "t": 12,
+     "g": 17,
+     "pkt": 3
+    },
+    {
      "pl": 5,
      "id": 44636,
      "n": "Minerva Lintgen",
-     "sp": 2,
-     "s": 0,
+     "sp": 3,
+     "s": 1,
      "u": 0,
      "nl": 2,
-     "t": 4,
-     "g": 24,
-     "pkt": 0
+     "t": 12,
+     "g": 26,
+     "pkt": 3
     },
     {
      "pl": 6,
@@ -25758,9 +25758,9 @@
       "n": "Jeunesse Junglinster III",
       "c": 500062
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 8,
+     "as": 2,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Lintgen, synth.)"
     },
@@ -25927,6 +25927,18 @@
     },
     {
      "pl": 2,
+     "id": 44911,
+     "n": "Jeunesse Junglinster IV",
+     "sp": 2,
+     "s": 1,
+     "u": 0,
+     "nl": 1,
+     "t": 7,
+     "g": 8,
+     "pkt": 3
+    },
+    {
+     "pl": 3,
      "id": 46761,
      "n": "ENT UMW/Biwer/Berbourg III",
      "sp": 2,
@@ -25938,7 +25950,7 @@
      "pkt": 3
     },
     {
-     "pl": 3,
+     "pl": 4,
      "id": 44757,
      "n": "Victoria Rosport II",
      "sp": 3,
@@ -25950,27 +25962,15 @@
      "pkt": 3
     },
     {
-     "pl": 4,
-     "id": 44911,
-     "n": "Jeunesse Junglinster IV",
-     "sp": 1,
-     "s": 0,
-     "u": 0,
-     "nl": 1,
-     "t": 4,
-     "g": 6,
-     "pkt": 0
-    },
-    {
      "pl": 5,
      "id": 46193,
      "n": "CS Grevenmacher II",
-     "sp": 1,
+     "sp": 2,
      "s": 0,
      "u": 0,
-     "nl": 1,
-     "t": 4,
-     "g": 8,
+     "nl": 2,
+     "t": 6,
+     "g": 11,
      "pkt": 0
     }
    ],
@@ -26069,9 +26069,9 @@
       "n": "Jeunesse Junglinster IV",
       "c": 500062
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Grevenmacher, synth.)"
     },
