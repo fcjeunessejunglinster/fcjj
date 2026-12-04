@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T11:16:32.243Z",
+ "stand": "2026-12-04T14:43:59.151Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -22645,7 +22645,7 @@
     },
     {
      "id": 6231051,
-     "d": "2026-12-13T11:00:00+01:00",
+     "d": "2026-12-10T19:00:00+01:00",
      "tag": 5,
      "h": {
       "id": 45973,
@@ -22967,6 +22967,26 @@
      "ort": "Terrain 2 (Itzig, synth.)"
     },
     {
+     "id": 6253042,
+     "d": "2026-12-05T11:00:00+01:00",
+     "tag": 4,
+     "h": {
+      "id": 45148,
+      "n": "US Sandweiler",
+      "c": 500105
+     },
+     "a": {
+      "id": 45771,
+      "n": "FC Blo-Wäiss Izeg",
+      "c": 500061
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 2 (Sandweiler, synth.)"
+    },
+    {
      "id": 6253041,
      "d": "2026-12-06T11:00:00+01:00",
      "tag": 4,
@@ -23005,26 +23025,6 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
-    },
-    {
-     "id": 6253042,
-     "d": "2026-12-06T11:00:00+01:00",
-     "tag": 4,
-     "h": {
-      "id": 45148,
-      "n": "US Sandweiler",
-      "c": 500105
-     },
-     "a": {
-      "id": 45771,
-      "n": "FC Blo-Wäiss Izeg",
-      "c": 500061
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain 2 (Sandweiler, synth.)"
     },
     {
      "id": 6253052,
@@ -25077,6 +25077,26 @@
      "ort": "Terrain um Gréin (Remich, synth.)"
     },
     {
+     "id": 6345053,
+     "d": "2026-12-10T18:00:00+01:00",
+     "tag": 5,
+     "h": {
+      "id": 44738,
+      "n": "Jeunesse Junglinster I",
+      "c": 500062
+     },
+     "a": {
+      "id": 44755,
+      "n": "Victoria Rosport I",
+      "c": 500103
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 2 (Junglinster, synth.)"
+    },
+    {
      "id": 6345051,
      "d": "2026-12-12T14:00:00+01:00",
      "tag": 5,
@@ -25115,26 +25135,6 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
-    },
-    {
-     "id": 6345053,
-     "d": "2026-12-12T16:00:00+01:00",
-     "tag": 5,
-     "h": {
-      "id": 44738,
-      "n": "Jeunesse Junglinster I",
-      "c": 500062
-     },
-     "a": {
-      "id": 44755,
-      "n": "Victoria Rosport I",
-      "c": 500103
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain 2 (Junglinster, synth.)"
     }
    ],
    "start": "2026-11-14T15:00:00+01:00"
