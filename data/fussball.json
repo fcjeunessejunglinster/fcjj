@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T15:03:26.589Z",
+ "stand": "2026-12-05T15:18:20.393Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25030,9 +25030,9 @@
       "n": "Jeunesse Junglinster I",
       "c": 500062
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 12,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Grevenmacher, synth.)"
     },
@@ -25455,9 +25455,9 @@
       "n": "Résidence Walferdange II",
       "c": 500119
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Am Brill (Moutfort, synth.)"
     },
@@ -26129,9 +26129,9 @@
       "n": "CS Grevenmacher II",
       "c": 500050
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain au Parc (Mertert, synth.)"
     },
