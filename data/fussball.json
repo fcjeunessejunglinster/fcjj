@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T19:48:18.801Z",
+ "stand": "2026-12-05T20:18:51.467Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -4264,6 +4264,18 @@
     },
     {
      "pl": 4,
+     "id": 44722,
+     "n": "Jeunesse Junglinster",
+     "sp": 9,
+     "s": 5,
+     "u": 2,
+     "nl": 2,
+     "t": 28,
+     "g": 20,
+     "pkt": 17
+    },
+    {
+     "pl": 5,
      "id": 45308,
      "n": "FF Norden 02 Weiswampach-Hupperdange I",
      "sp": 8,
@@ -4275,7 +4287,7 @@
      "pkt": 16
     },
     {
-     "pl": 5,
+     "pl": 6,
      "id": 45428,
      "n": "ENT Berbourg/UMW I",
      "sp": 9,
@@ -4285,18 +4297,6 @@
      "t": 39,
      "g": 34,
      "pkt": 15
-    },
-    {
-     "pl": 6,
-     "id": 44722,
-     "n": "Jeunesse Junglinster",
-     "sp": 8,
-     "s": 4,
-     "u": 2,
-     "nl": 2,
-     "t": 25,
-     "g": 18,
-     "pkt": 14
     },
     {
      "pl": 7,
@@ -4326,12 +4326,12 @@
      "pl": 9,
      "id": 45520,
      "n": "Daring Echternach",
-     "sp": 8,
+     "sp": 9,
      "s": 3,
      "u": 0,
-     "nl": 5,
-     "t": 11,
-     "g": 29,
+     "nl": 6,
+     "t": 13,
+     "g": 32,
      "pkt": 9
     },
     {
@@ -23121,6 +23121,18 @@
     },
     {
      "pl": 3,
+     "id": 44732,
+     "n": "Jeunesse Junglinster",
+     "sp": 4,
+     "s": 2,
+     "u": 1,
+     "nl": 1,
+     "t": 19,
+     "g": 8,
+     "pkt": 7
+    },
+    {
+     "pl": 4,
      "id": 45920,
      "n": "FC Wiltz 71",
      "sp": 4,
@@ -23132,7 +23144,7 @@
      "pkt": 6
     },
     {
-     "pl": 4,
+     "pl": 5,
      "id": 46357,
      "n": "ENT Biwer/Berbourg/UMW",
      "sp": 3,
@@ -23144,31 +23156,7 @@
      "pkt": 4
     },
     {
-     "pl": 5,
-     "id": 44732,
-     "n": "Jeunesse Junglinster",
-     "sp": 3,
-     "s": 1,
-     "u": 1,
-     "nl": 1,
-     "t": 5,
-     "g": 8,
-     "pkt": 4
-    },
-    {
      "pl": 6,
-     "id": 46518,
-     "n": "ENT Feulen/Grevels/Heiderscheid",
-     "sp": 3,
-     "s": 0,
-     "u": 0,
-     "nl": 3,
-     "t": 4,
-     "g": 14,
-     "pkt": 0
-    },
-    {
-     "pl": 7,
      "id": 46746,
      "n": "ENT Schieren/Colmarberg/Erpeldange II",
      "sp": 4,
@@ -23177,6 +23165,18 @@
      "nl": 4,
      "t": 10,
      "g": 23,
+     "pkt": 0
+    },
+    {
+     "pl": 7,
+     "id": 46518,
+     "n": "ENT Feulen/Grevels/Heiderscheid",
+     "sp": 4,
+     "s": 0,
+     "u": 0,
+     "nl": 4,
+     "t": 4,
+     "g": 28,
      "pkt": 0
     }
    ],
@@ -23997,18 +23997,6 @@
    "tabelle": [
     {
      "pl": 1,
-     "id": 46398,
-     "n": "AS Red Black Luxembourg II",
-     "sp": 3,
-     "s": 3,
-     "u": 0,
-     "nl": 0,
-     "t": 9,
-     "g": 4,
-     "pkt": 9
-    },
-    {
-     "pl": 2,
      "id": 45899,
      "n": "US Hostert II",
      "sp": 4,
@@ -24017,6 +24005,18 @@
      "nl": 1,
      "t": 13,
      "g": 9,
+     "pkt": 9
+    },
+    {
+     "pl": 2,
+     "id": 46398,
+     "n": "AS Red Black Luxembourg II",
+     "sp": 4,
+     "s": 3,
+     "u": 0,
+     "nl": 1,
+     "t": 11,
+     "g": 8,
      "pkt": 9
     },
     {
@@ -24045,6 +24045,18 @@
     },
     {
      "pl": 5,
+     "id": 46003,
+     "n": "Yellow Boys Weiler-la-Tour I",
+     "sp": 4,
+     "s": 1,
+     "u": 1,
+     "nl": 2,
+     "t": 10,
+     "g": 12,
+     "pkt": 4
+    },
+    {
+     "pl": 6,
      "id": 45769,
      "n": "ENT Izeg/Sandweiler I",
      "sp": 4,
@@ -24054,18 +24066,6 @@
      "t": 9,
      "g": 12,
      "pkt": 3
-    },
-    {
-     "pl": 6,
-     "id": 46003,
-     "n": "Yellow Boys Weiler-la-Tour I",
-     "sp": 3,
-     "s": 0,
-     "u": 1,
-     "nl": 2,
-     "t": 6,
-     "g": 10,
-     "pkt": 1
     }
    ],
    "spiele": [
@@ -24392,6 +24392,18 @@
     },
     {
      "pl": 2,
+     "id": 46219,
+     "n": "FC Lorentzweiler",
+     "sp": 4,
+     "s": 3,
+     "u": 0,
+     "nl": 1,
+     "t": 30,
+     "g": 8,
+     "pkt": 9
+    },
+    {
+     "pl": 3,
      "id": 44735,
      "n": "Jeunesse Junglinster II",
      "sp": 4,
@@ -24403,51 +24415,39 @@
      "pkt": 7
     },
     {
-     "pl": 3,
-     "id": 46219,
-     "n": "FC Lorentzweiler",
-     "sp": 3,
-     "s": 2,
-     "u": 0,
-     "nl": 1,
-     "t": 14,
-     "g": 8,
-     "pkt": 6
-    },
-    {
      "pl": 4,
-     "id": 46268,
-     "n": "ENT Canach/Mensdorf/Munsbach II",
-     "sp": 3,
+     "id": 45290,
+     "n": "ENT Lintgen/Walferdange/Steinsel II",
+     "sp": 4,
      "s": 1,
-     "u": 0,
+     "u": 1,
      "nl": 2,
-     "t": 7,
-     "g": 19,
-     "pkt": 3
+     "t": 13,
+     "g": 18,
+     "pkt": 4
     },
     {
      "pl": 5,
-     "id": 45290,
-     "n": "ENT Lintgen/Walferdange/Steinsel II",
-     "sp": 3,
-     "s": 0,
-     "u": 1,
-     "nl": 2,
-     "t": 6,
-     "g": 17,
-     "pkt": 1
+     "id": 46268,
+     "n": "ENT Canach/Mensdorf/Munsbach II",
+     "sp": 4,
+     "s": 1,
+     "u": 0,
+     "nl": 3,
+     "t": 7,
+     "g": 35,
+     "pkt": 3
     },
     {
      "pl": 6,
      "id": 46758,
      "n": "ENT Ënnersauer-Mëllerdall II",
-     "sp": 3,
+     "sp": 4,
      "s": 0,
      "u": 0,
-     "nl": 3,
-     "t": 0,
-     "g": 17,
+     "nl": 4,
+     "t": 1,
+     "g": 24,
      "pkt": 0
     }
    ],
