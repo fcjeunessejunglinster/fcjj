@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T14:18:29.240Z",
+ "stand": "2026-12-05T15:03:26.589Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25435,9 +25435,9 @@
       "n": "Jeunesse Junglinster II",
       "c": 500062
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 0,
+     "as": 13,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Henri Bausch (Steinsel, synth.)"
     },
