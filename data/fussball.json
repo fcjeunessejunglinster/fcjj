@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T12:19:27.196Z",
+ "stand": "2026-12-05T13:33:20.202Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -26109,9 +26109,9 @@
       "n": "US Berdorf-Consdorf 01",
       "c": 1000026
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 0,
+     "as": 11,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
     },
