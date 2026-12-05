@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T19:18:26.038Z",
+ "stand": "2026-12-05T19:48:18.801Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -5427,9 +5427,9 @@
       "n": "Jeunesse Junglinster",
       "c": 500062
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Breil (Echternach, synth.)"
     },
@@ -24303,9 +24303,9 @@
       "n": "Yellow Boys Weiler-la-Tour I",
       "c": 500121
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 4,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Gaston Diderich (Luxembourg, synth.)"
     },
