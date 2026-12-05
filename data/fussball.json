@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T18:18:31.141Z",
+ "stand": "2026-12-05T18:48:30.342Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -24687,9 +24687,9 @@
       "n": "ENT Canach/Mensdorf/Munsbach II",
       "c": 500019
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 16,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Lorentzweiler, synth.)"
     },
