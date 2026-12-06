@@ -321,6 +321,7 @@ footer{text-align:center;font-size:13px;color:var(--leise);padding:0 14px 30px}
 .hilfe .schon{padding:14px;color:var(--sieg);font-weight:700}
 .teilen .ok{font-size:13px;color:var(--leise);min-height:1.2em}
 @media (min-width:600px){.raster button{font-size:15px}}
+.gratul{border:2px solid #d50000;text-align:center;padding:16px 14px}.gratul .gratultitel{font-weight:800;font-size:1.1em;margin-bottom:8px}.gratul p{margin:0;line-height:1.45}
 </style>
 </head>
 <body>
@@ -341,7 +342,7 @@ footer{text-align:center;font-size:13px;color:var(--leise);padding:0 14px 30px}
 
 <script>
 "use strict";
-const FASSUNG = "2026-12-04 c";
+const FASSUNG = "2026-12-06 a";
 const TZ = "Europe/Luxembourg";
 const KEINE_ERG = ["U7", "U9", "U11", "WU11"];
 const MERK = "fcjj_v1_";
@@ -980,6 +981,8 @@ function teamHtml(t, now) {
   const tickerTest = location.hash === "#liveticker" && FUPA_WIDGET[t.reiter];
   let html = (heute ? heuteHtml(heute, now, kinder, seKnopf(t) + seLivePlatz(t, heute.sp)) + (FUPA_WIDGET[t.reiter] ? fupaHtml(FUPA_WIDGET[t.reiter], heute.sp.d) : "") : tickerTest ? fupaHtml(FUPA_WIDGET[t.reiter], "") : "")
     + (morgen ? morgenHtml(morgen, now) : "") + letztesHtml(t, spiele, now, aktuell, kinder);
+  // Herbstmeister 2026/27 (vom Verein, 06.12.2026): oben im Seniors-Reiter bis zum Beginn der Rückrunde (Ende Januar)
+  if (t.kat === "SEN" && now < new Date("2027-02-01T00:00:00+01:00")) html += `<section class="karte gratul"><div class="gratultitel">🔴⚪⚫ Glückwunsch zur Herbstmeisterschaft! 🍂🏆</div><p>Starke Hinrunde, starke Teamleistung! Herzlichen Glückwunsch an die Mannschaft und das Trainerteam. Genießt den Moment – wir freuen uns auf die Rückrunde mit euch! 💪⚽</p></section>`;
   html += naechsteKarte(kommend, now, kalenderKnopf(t)) + seNurKarte(t) + eventsKarte(now, t.kat);
   if (aktuell) html += tabelleKarte(aktuell, t);
   html += statistikKarte(t);
