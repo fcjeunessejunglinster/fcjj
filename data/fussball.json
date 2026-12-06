@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T10:18:22.729Z",
+ "stand": "2026-12-06T11:18:17.520Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -23020,9 +23020,9 @@
       "n": "ENT Région Moselle",
       "c": 1000426
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
     },
