@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T16:48:21.082Z",
+ "stand": "2026-12-06T17:48:25.741Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -2371,9 +2371,9 @@
       "n": "Union 05 Kayl-Tétange",
       "c": 1000235
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Kuerzwénkel (Consdorf)"
     },
