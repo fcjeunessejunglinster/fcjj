@@ -342,7 +342,7 @@ footer{text-align:center;font-size:13px;color:var(--leise);padding:0 14px 30px}
 
 <script>
 "use strict";
-const FASSUNG = "2026-12-06 a";
+const FASSUNG = "2026-12-06 b";
 const TZ = "Europe/Luxembourg";
 const KEINE_ERG = ["U7", "U9", "U11", "WU11"];
 const MERK = "fcjj_v1_";
@@ -982,7 +982,12 @@ function teamHtml(t, now) {
   let html = (heute ? heuteHtml(heute, now, kinder, seKnopf(t) + seLivePlatz(t, heute.sp)) + (FUPA_WIDGET[t.reiter] ? fupaHtml(FUPA_WIDGET[t.reiter], heute.sp.d) : "") : tickerTest ? fupaHtml(FUPA_WIDGET[t.reiter], "") : "")
     + (morgen ? morgenHtml(morgen, now) : "") + letztesHtml(t, spiele, now, aktuell, kinder);
   // Herbstmeister 2026/27 (vom Verein, 06.12.2026): oben im Seniors-Reiter bis zum Beginn der Rückrunde (Ende Januar)
-  if (t.kat === "SEN" && now < new Date("2027-02-01T00:00:00+01:00")) html += `<section class="karte gratul"><div class="gratultitel">🔴⚪⚫ Glückwunsch zur Herbstmeisterschaft! 🍂🏆</div><p>Starke Hinrunde, starke Teamleistung! Herzlichen Glückwunsch an die Mannschaft und das Trainerteam. Genießt den Moment – wir freuen uns auf die Rückrunde mit euch! 💪⚽</p></section>`;
+  if (t.kat === "SEN" && now < new Date("2027-02-01T00:00:00+01:00")) {
+    const g = { de: ["Glückwunsch zur Herbstmeisterschaft!", "Starke Hinrunde, starke Teamleistung! Herzlichen Glückwunsch an die Mannschaft und das Trainerteam. Genießt den Moment – wir freuen uns auf die Rückrunde mit euch!"],
+      fr: ["Félicitations pour le titre de champion d’automne !", "Superbe phase aller, superbe performance collective ! Toutes nos félicitations à l’équipe et au staff. Profitez de ce moment – on se réjouit de vivre la phase retour avec vous !"],
+      en: ["Congratulations on being autumn champions!", "A strong first half of the season and a great team effort! Congratulations to the team and the coaching staff. Enjoy the moment – we look forward to the second half of the season with you!"] }[LANG] || [];
+    html += `<section class="karte gratul"><div class="gratultitel">🔴⚪⚫ ${g[0]} 🍂🏆</div><p>${g[1]} 💪⚽</p></section>`;
+  }
   html += naechsteKarte(kommend, now, kalenderKnopf(t)) + seNurKarte(t) + eventsKarte(now, t.kat);
   if (aktuell) html += tabelleKarte(aktuell, t);
   html += statistikKarte(t);
