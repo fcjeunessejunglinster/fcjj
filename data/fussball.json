@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T20:18:51.467Z",
+ "stand": "2026-12-06T03:31:22.180Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25582,25 +25582,25 @@
      "pl": 5,
      "id": 44636,
      "n": "Minerva Lintgen",
-     "sp": 3,
+     "sp": 4,
      "s": 1,
      "u": 0,
-     "nl": 2,
+     "nl": 3,
      "t": 12,
-     "g": 26,
+     "g": 29,
      "pkt": 3
     },
     {
      "pl": 6,
      "id": 46179,
      "n": "Blo-Wäiss Medernach II",
-     "sp": 3,
-     "s": 0,
+     "sp": 4,
+     "s": 1,
      "u": 0,
      "nl": 3,
-     "t": 1,
+     "t": 4,
      "g": 31,
-     "pkt": 0
+     "pkt": 3
     }
    ],
    "spiele": [
@@ -25838,9 +25838,9 @@
       "n": "Minerva Lintgen",
       "c": 500070
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Stegen, synth.)"
     },
@@ -26614,7 +26614,7 @@
   }
  },
  "kategorien": {
-  "tag": "2026-12-05",
+  "tag": "2026-12-06",
   "saison": "20262027",
   "ids": {
    "1": "SEN",
