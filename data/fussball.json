@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T12:33:34.120Z",
+ "stand": "2026-12-06T12:48:27.854Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -22637,9 +22637,9 @@
       "n": "Racing FC Union Luxembourg",
       "c": 1000234
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 9,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Amadéo Barozzi (Dudelange, synth.)"
     },
