@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T16:18:47.391Z",
+ "stand": "2026-12-06T16:48:21.082Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25070,9 +25070,9 @@
       "n": "Victoria Rosport I",
       "c": 500103
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain um Gréin (Remich, synth.)"
     },
