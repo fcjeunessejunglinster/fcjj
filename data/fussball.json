@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T09:18:26.958Z",
+ "stand": "2026-12-06T09:48:21.101Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25798,9 +25798,9 @@
       "n": "Marisca Mersch II",
       "c": 500080
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
     },
