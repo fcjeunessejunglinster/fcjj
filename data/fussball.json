@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T18:18:24.704Z",
+ "stand": "2026-12-06T18:48:25.682Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -2271,9 +2271,9 @@
       "n": "CS Oberkorn",
       "c": 500090
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 6,
+     "as": 2,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Koericherberg (Hobscheid)"
     },
