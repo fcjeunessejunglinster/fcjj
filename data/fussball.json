@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T12:48:27.854Z",
+ "stand": "2026-12-06T14:18:22.447Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -22333,28 +22333,40 @@
      "pl": 1,
      "id": 45293,
      "n": "Racing FC Union Luxembourg",
-     "sp": 3,
-     "s": 3,
+     "sp": 4,
+     "s": 4,
      "u": 0,
      "nl": 0,
-     "t": 30,
-     "g": 2,
-     "pkt": 9
+     "t": 39,
+     "g": 3,
+     "pkt": 12
     },
     {
      "pl": 2,
-     "id": 46415,
-     "n": "ENT Red Black Red Star Luxembourg I",
-     "sp": 3,
-     "s": 2,
+     "id": 45973,
+     "n": "Atert Bissen",
+     "sp": 4,
+     "s": 3,
      "u": 0,
      "nl": 1,
-     "t": 19,
-     "g": 8,
-     "pkt": 6
+     "t": 13,
+     "g": 9,
+     "pkt": 9
     },
     {
      "pl": 3,
+     "id": 46415,
+     "n": "ENT Red Black Red Star Luxembourg I",
+     "sp": 4,
+     "s": 2,
+     "u": 0,
+     "nl": 2,
+     "t": 20,
+     "g": 12,
+     "pkt": 6
+    },
+    {
+     "pl": 4,
      "id": 45153,
      "n": "Jeunesse Junglinster",
      "sp": 4,
@@ -22366,27 +22378,15 @@
      "pkt": 6
     },
     {
-     "pl": 4,
-     "id": 45973,
-     "n": "Atert Bissen",
-     "sp": 3,
-     "s": 2,
-     "u": 0,
-     "nl": 1,
-     "t": 9,
-     "g": 8,
-     "pkt": 6
-    },
-    {
      "pl": 5,
      "id": 46426,
      "n": "F91 Dudelange I",
-     "sp": 3,
+     "sp": 4,
      "s": 1,
      "u": 0,
-     "nl": 2,
-     "t": 3,
-     "g": 5,
+     "nl": 3,
+     "t": 4,
+     "g": 14,
      "pkt": 3
     },
     {
@@ -22762,27 +22762,27 @@
     },
     {
      "pl": 5,
-     "id": 46241,
-     "n": "Avenir Beggen",
-     "sp": 3,
+     "id": 45389,
+     "n": "ENT Wormeldange/Munsbach/Hostert",
+     "sp": 4,
      "s": 1,
-     "u": 0,
+     "u": 1,
      "nl": 2,
-     "t": 26,
-     "g": 14,
-     "pkt": 3
+     "t": 9,
+     "g": 27,
+     "pkt": 4
     },
     {
      "pl": 6,
-     "id": 45389,
-     "n": "ENT Wormeldange/Munsbach/Hostert",
-     "sp": 3,
-     "s": 0,
-     "u": 1,
-     "nl": 2,
-     "t": 6,
-     "g": 27,
-     "pkt": 1
+     "id": 46241,
+     "n": "Avenir Beggen",
+     "sp": 4,
+     "s": 1,
+     "u": 0,
+     "nl": 3,
+     "t": 26,
+     "g": 17,
+     "pkt": 3
     }
    ],
    "spiele": [
