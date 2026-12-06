@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T14:18:22.447Z",
+ "stand": "2026-12-06T15:48:24.395Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -23880,9 +23880,9 @@
       "n": "FC Kopstal 33",
       "c": 500066
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 7,
+     "as": 4,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Hobscheid)"
     },
