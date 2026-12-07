@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T03:50:15.579Z",
+ "stand": "2026-12-07T17:18:18.439Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -22714,6 +22714,18 @@
    "tabelle": [
     {
      "pl": 1,
+     "id": 44729,
+     "n": "Jeunesse Junglinster",
+     "sp": 4,
+     "s": 3,
+     "u": 1,
+     "nl": 0,
+     "t": 20,
+     "g": 11,
+     "pkt": 10
+    },
+    {
+     "pl": 2,
      "id": 46034,
      "n": "ENT Région Moselle",
      "sp": 4,
@@ -22725,31 +22737,7 @@
      "pkt": 9
     },
     {
-     "pl": 2,
-     "id": 44729,
-     "n": "Jeunesse Junglinster",
-     "sp": 4,
-     "s": 2,
-     "u": 1,
-     "nl": 1,
-     "t": 17,
-     "g": 14,
-     "pkt": 7
-    },
-    {
      "pl": 3,
-     "id": 45771,
-     "n": "FC Blo-Wäiss Izeg",
-     "sp": 4,
-     "s": 2,
-     "u": 0,
-     "nl": 2,
-     "t": 25,
-     "g": 49,
-     "pkt": 6
-    },
-    {
-     "pl": 4,
      "id": 45148,
      "n": "US Sandweiler",
      "sp": 4,
@@ -22761,7 +22749,7 @@
      "pkt": 5
     },
     {
-     "pl": 5,
+     "pl": 4,
      "id": 45389,
      "n": "ENT Wormeldange/Munsbach/Hostert",
      "sp": 4,
@@ -22773,7 +22761,7 @@
      "pkt": 4
     },
     {
-     "pl": 6,
+     "pl": 5,
      "id": 46241,
      "n": "Avenir Beggen",
      "sp": 4,
@@ -22782,6 +22770,18 @@
      "nl": 3,
      "t": 26,
      "g": 17,
+     "pkt": 3
+    },
+    {
+     "pl": 6,
+     "id": 45771,
+     "n": "FC Blo-Wäiss Izeg",
+     "sp": 4,
+     "s": 1,
+     "u": 0,
+     "nl": 3,
+     "t": 22,
+     "g": 52,
      "pkt": 3
     }
    ],
@@ -22960,8 +22960,8 @@
       "n": "Jeunesse Junglinster",
       "c": 500062
      },
-     "hs": 8,
-     "as": 5,
+     "hs": 5,
+     "as": 8,
      "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Itzig, synth.)"
@@ -23133,27 +23133,27 @@
     },
     {
      "pl": 4,
-     "id": 45920,
-     "n": "FC Wiltz 71",
+     "id": 46357,
+     "n": "ENT Biwer/Berbourg/UMW",
      "sp": 4,
      "s": 2,
-     "u": 0,
-     "nl": 2,
-     "t": 11,
-     "g": 10,
-     "pkt": 6
+     "u": 1,
+     "nl": 1,
+     "t": 16,
+     "g": 13,
+     "pkt": 7
     },
     {
      "pl": 5,
-     "id": 46357,
-     "n": "ENT Biwer/Berbourg/UMW",
-     "sp": 3,
-     "s": 1,
-     "u": 1,
-     "nl": 1,
-     "t": 13,
+     "id": 45920,
+     "n": "FC Wiltz 71",
+     "sp": 5,
+     "s": 2,
+     "u": 0,
+     "nl": 3,
+     "t": 11,
      "g": 13,
-     "pkt": 4
+     "pkt": 6
     },
     {
      "pl": 6,
@@ -23423,6 +23423,27 @@
      "ort": "Terrain 2 (Lorentzweiler, synth.)"
     },
     {
+     "id": 3276054,
+     "d": "2026-12-05T00:00:01+01:00",
+     "tag": 5,
+     "h": {
+      "id": 46357,
+      "n": "ENT Biwer/Berbourg/UMW",
+      "c": 500013
+     },
+     "a": {
+      "id": 45920,
+      "n": "FC Wiltz 71",
+      "c": 500124
+     },
+     "hs": 3,
+     "as": 0,
+     "gespielt": true,
+     "forfait": true,
+     "bem": "FF",
+     "ort": "Terrain 2 (Berbourg, synth.)"
+    },
+    {
      "id": 3276053,
      "d": "2026-12-05T15:00:00+01:00",
      "tag": 5,
@@ -23441,26 +23462,6 @@
      "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Walferdange, synth.)"
-    },
-    {
-     "id": 3276054,
-     "d": "2026-12-05T16:30:00+01:00",
-     "tag": 5,
-     "h": {
-      "id": 46357,
-      "n": "ENT Biwer/Berbourg/UMW",
-      "c": 500013
-     },
-     "a": {
-      "id": 45920,
-      "n": "FC Wiltz 71",
-      "c": 500124
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain 2 (Berbourg, synth.)"
     },
     {
      "id": 3276051,
