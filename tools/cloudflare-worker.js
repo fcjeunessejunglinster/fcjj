@@ -243,6 +243,11 @@ function buvetteSchichten(d, ab = Date.now()) {
     for (const b of bloecke) aus.push({ id: b.id, von: b.an - 18e5, bis: Math.floor((Math.max(...b.spiele.map(s => s.ende)) + (b.spiele[0].sen ? 36e5 : 18e5)) / 9e5) * 9e5,   // Seniors: 1 Std. nach Spielende (23.11.2026)   // höchstens 30 min nach Spielende, auf die Viertelstunde abgerundet
       sen: b.spiele[0].sen, spiele: b.spiele.map(s => ({ team: s.team, gegner: s.gegner, h: s.h, a: s.a })), ort: b.spiele[0].ort });
   }
+  // Zusätzliche Schichten ohne FLF-Spiel aus data/buvette-extra.json (z. B. LALUX Indoor Cup; vom Verein, 08.12.2026)
+  for (const x of d.buvExtra || []) {
+    const von = Date.parse(x.von), bis = Date.parse(x.bis); if (!(bis > ab) || !x.id) continue;
+    aus.push({ id: x.id, von, bis, sen: false, extra: true, spiele: [{ team: x.titel || "Buvette", gegner: x.ort || "", h: null, a: null }], ort: x.ort || "" });
+  }
   return aus.filter(s => s.bis > ab).sort((a, b) => a.von - b.von);
 }
 // Heim-/Auswärtstausch laut SportEasy (gleicher Code in index.html und im Worker; vom Verein, 28.11.2026):
@@ -267,10 +272,14 @@ function seHeimTausch(d, seSpiele) {
     sp.flfOrt = sp.ort; sp.ort = e.ort || undefined; sp.tausch = true;
   }
 }
+// Zusätzliche Schichten (Turniere, Events) aus dem Repo: neue Schichten brauchen kein neues Deploy (vom Verein, 08.12.2026)
+async function buvExtra() {
+  try { const r = await fetch(DATEN_URL.replace("fussball.json", "buvette-extra.json"), { cf: { cacheTtl: 300, cacheEverything: true } }); return r.ok ? (await r.json()).schichten || [] : []; } catch (e) { return []; }
+}
 async function buvetteSchicht(id, env) {
   const r = await fetch(DATEN_URL, { cf: { cacheTtl: 300, cacheEverything: true } });
   if (!r.ok) return null;
-  const d = await r.json();
+  const d = await r.json(); d.buvExtra = await buvExtra();
   if (env?.SE_USER) try { seHeimTausch(d, (await seDaten(env)).spiele); } catch (e) {}
   return buvetteSchichten(d).find(x => x.id === id) || null;
 }
@@ -467,7 +476,7 @@ async function buvFreitagsMail(env, sofort = false) {
   // Immer die laufende Woche Montag–Sonntag (vom Verein, 28.11.2026), wie im Reiter „Buvette Help“.
   const jetzt = Date.now(), wt = ortszeit(new Date(jetzt)).tag || 7;
   const woche = new Set(Array.from({ length: 7 }, (_, i) => lxTag(new Date(jetzt + (i - (wt - 1)) * 864e5 + 3600e3 * 2))));
-  const d = await r.json();
+  const d = await r.json(); d.buvExtra = await buvExtra();
   if (env.SE_USER) try { seHeimTausch(d, (await seDaten(env)).spiele); } catch (e) {}
   const alle = buvetteSchichten(d, jetzt).filter(x => woche.has(lxTag(new Date(x.von))));
   const offen = [];

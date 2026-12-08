@@ -342,7 +342,7 @@ footer{text-align:center;font-size:13px;color:var(--leise);padding:0 14px 30px}
 
 <script>
 "use strict";
-const FASSUNG = "2026-12-07 a";
+const FASSUNG = "2026-12-08 a";
 const TZ = "Europe/Luxembourg";
 const KEINE_ERG = ["U7", "U9", "U11", "WU11"];
 const MERK = "fcjj_v1_";
@@ -1857,6 +1857,11 @@ function buvetteSchichten(d, ab = Date.now()) {
     for (const b of bloecke) aus.push({ id: b.id, von: b.an - 18e5, bis: Math.floor((Math.max(...b.spiele.map(s => s.ende)) + (b.spiele[0].sen ? 36e5 : 18e5)) / 9e5) * 9e5,   // Seniors: 1 Std. nach Spielende (23.11.2026)   // höchstens 30 min nach Spielende, auf die Viertelstunde abgerundet
       sen: b.spiele[0].sen, spiele: b.spiele.map(s => ({ team: s.team, gegner: s.gegner, h: s.h, a: s.a })), ort: b.spiele[0].ort });
   }
+  // Zusätzliche Schichten ohne FLF-Spiel aus data/buvette-extra.json (z. B. LALUX Indoor Cup; vom Verein, 08.12.2026)
+  for (const x of d.buvExtra || []) {
+    const von = Date.parse(x.von), bis = Date.parse(x.bis); if (!(bis > ab) || !x.id) continue;
+    aus.push({ id: x.id, von, bis, sen: false, extra: true, spiele: [{ team: x.titel || "Buvette", gegner: x.ort || "", h: null, a: null }], ort: x.ort || "" });
+  }
   return aus.filter(s => s.bis > ab).sort((a, b) => a.von - b.von);
 }
 
@@ -1900,7 +1905,7 @@ function buvetteKarte(now) {
       : n != null && n < buvMax(x.id) ? `<button type="button" class="knopf buvan" data-buv-an="${x.id}">${b.an}</button>` : "";
     const v = new Date(x.von), t = tagKey(v), kopf = t !== tag ? `</ul><div class="tag">${esc(langDatum(new Date(t + "T12:00:00Z")))}</div><ul class="spiele">` : "";
     tag = t;
-    return `${kopf}<li class="buvzeile${!n ? " leer" : ""}"><div><b>${uhr(v)}–${uhr(new Date(x.bis))}</b><div class="klein">${x.spiele.map(sp => `<div class="buvspiel">${logoHtml(sp.h)}<span>${esc(sp.team)}</span> – ${logoHtml(sp.a)}<span>${esc(sp.gegner)}</span></div>`).join("")}</div></div><div class="buvaktion">${st}<span>${knopf}</span></div></li>`;
+    return `${kopf}<li class="buvzeile${!n ? " leer" : ""}"><div><b>${uhr(v)}–${uhr(new Date(x.bis))}</b><div class="klein">${x.spiele.map(sp => x.extra ? `<div class="buvspiel"><span><b>${esc(sp.team)}</b> · ${esc(sp.gegner)}</span></div>` : `<div class="buvspiel">${logoHtml(sp.h)}<span>${esc(sp.team)}</span> – ${logoHtml(sp.a)}<span>${esc(sp.gegner)}</span></div>`).join("")}</div></div><div class="buvaktion">${st}<span>${knopf}</span></div></li>`;
   };
   // Jugend zuerst, darunter ein eigener Abschnitt für die Seniors (vom Verein, 23.11.2026)
   const jugend = liste.filter(x => !x.sen), senioren = liste.filter(x => x.sen);
@@ -2377,18 +2382,20 @@ async function laden() {
   try { const v = await fetch("data/logos.json?t=" + Date.now(), { cache: "no-store" }); if (v.ok) { LOGOS = (await v.json()).logos || {}; merk.set("logos", JSON.stringify(LOGOS)); } } catch (e) {}
   try { const v = await fetch("data/sporteasy.json?t=" + Date.now(), { cache: "no-store" }); if (v.ok) { SPORTEASY = await v.json(); merk.set("sporteasy", JSON.stringify(SPORTEASY)); } } catch (e) {}
   try { const v = await fetch("data/videos.json?t=" + Date.now(), { cache: "no-store" }); if (v.ok) { VIDEOS = await v.json(); merk.set("videos", JSON.stringify(VIDEOS)); } } catch (e) {}
+  try { const v = await fetch("data/buvette-extra.json?t=" + Date.now(), { cache: "no-store" }); if (v.ok) { BUV_EXTRA = (await v.json()).schichten || []; merk.set("buvextra", JSON.stringify(BUV_EXTRA)); } } catch (e) {}
   try {
     const r = await fetch("data/fussball.json?t=" + Date.now(), { cache: "no-store" });
     if (!r.ok) throw new Error(r.status);
     const neu = await r.json();
-    D = neu; merk.set("data", JSON.stringify(neu));
+    D = neu; merk.set("data", JSON.stringify(neu)); D.buvExtra = BUV_EXTRA;
     seHeimTausch(D, ABSAGEN.spiele); seAbgleich(D, ABSAGEN.fehler ? [] : ABSAGEN.spiele); seErgAnwenden();
   } catch (e) {
-    if (!D) { try { D = JSON.parse(merk.get("data")); } catch (x) {} }
+    if (!D) { try { D = JSON.parse(merk.get("data")); D.buvExtra = BUV_EXTRA; } catch (x) {} }
   }
   render();
 }
 try { VIDEOS = JSON.parse(merk.get("videos")) || {}; } catch (e) {}
+var BUV_EXTRA = []; try { BUV_EXTRA = JSON.parse(merk.get("buvextra")) || []; } catch (e) {}
 try { LOGOS = JSON.parse(merk.get("logos")) || {}; } catch (e) {}
 // Nutzerzähler (vom Verein, 22.11.2026): einmal pro Tag und Handy ein anonymes „heute da“ an den Worker
 // (nur installiert/Browser, Sprache, Android/iPhone; keine ID). Statistik: Worker /statistik?key=…
