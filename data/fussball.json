@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T17:18:18.439Z",
+ "stand": "2026-12-08T06:04:48.371Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -4300,6 +4300,18 @@
     },
     {
      "pl": 7,
+     "id": 45919,
+     "n": "Marisca Mersch",
+     "sp": 10,
+     "s": 3,
+     "u": 2,
+     "nl": 5,
+     "t": 39,
+     "g": 35,
+     "pkt": 11
+    },
+    {
+     "pl": 8,
      "id": 46463,
      "n": "Young Boys Diekirch",
      "sp": 9,
@@ -4308,18 +4320,6 @@
      "nl": 5,
      "t": 33,
      "g": 28,
-     "pkt": 10
-    },
-    {
-     "pl": 8,
-     "id": 45919,
-     "n": "Marisca Mersch",
-     "sp": 9,
-     "s": 3,
-     "u": 1,
-     "nl": 5,
-     "t": 34,
-     "g": 30,
      "pkt": 10
     },
     {
@@ -4350,13 +4350,13 @@
      "pl": 11,
      "id": 46107,
      "n": "Jeunesse Schieren",
-     "sp": 8,
+     "sp": 9,
      "s": 1,
-     "u": 1,
+     "u": 2,
      "nl": 6,
-     "t": 15,
-     "g": 34,
-     "pkt": 4
+     "t": 20,
+     "g": 39,
+     "pkt": 5
     },
     {
      "pl": 12,
@@ -5467,9 +5467,9 @@
       "n": "Jeunesse Schieren",
       "c": 500107
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 5,
+     "as": 5,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Mersch, synth.)"
     },
@@ -26615,7 +26615,7 @@
   }
  },
  "kategorien": {
-  "tag": "2026-12-07",
+  "tag": "2026-12-08",
   "saison": "20262027",
   "ids": {
    "1": "SEN",
