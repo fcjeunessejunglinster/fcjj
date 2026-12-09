@@ -342,7 +342,7 @@ footer{text-align:center;font-size:13px;color:var(--leise);padding:0 14px 30px}
 
 <script>
 "use strict";
-const FASSUNG = "2026-12-09 a";
+const FASSUNG = "2026-12-09 b";
 const TZ = "Europe/Luxembourg";
 const KEINE_ERG = ["U7", "U9", "U11", "WU11"];
 const MERK = "fcjj_v1_";
@@ -1767,8 +1767,9 @@ const EVENTS = [
   // nicht in der Übersicht „Save the date“ (nurTeam). Ab der 2. Runde nur für Qualifizierte (vom Verein, 10.11.2026). Orte und Uhrzeiten stehen nicht im Kalender.
   ...[
     ["2026-12-05", "", 1, ["U9", "U11"]],
-    // 12.12. in Junglinster, Hall sportif Op Freinen: Heimturnier, deshalb auch in der Übersicht (vom Verein, 04.12.2026)
-    ["2026-12-12", "", 1, ["U9", "U11"], "Hall sportif Op Freinen, Junglinster",
+    // 12.12. POU in Junglinster, Hall sportif Op Freinen: Heimturnier, deshalb auch in der Übersicht (vom Verein, 04.12.2026)
+    ["2026-12-12", "2026-12-13", 1, ["U9"]],   // PUP spielen nicht in Junglinster (vom Verein, 09.12.2026)
+    ["2026-12-12", "", 1, ["U11"], "Hall sportif Op Freinen, Junglinster",
       { url: "https://www.meinturnierplan.de/c/tmv4sb7a/lalux-u11-2026-junglinster/", kats: ["U11"], name: "U11" }],   // Spielplan & Ergebnisse U11 (vom Verein, 09.12.2026)
     // 02.01. MIN ebenfalls in Junglinster, Hall sportif Op Freinen (vom Verein, 04.12.2026)
     ["2027-01-02", "", 1, ["U13"], "Hall sportif Op Freinen, Junglinster"],
