@@ -342,7 +342,7 @@ footer{text-align:center;font-size:13px;color:var(--leise);padding:0 14px 30px}
 
 <script>
 "use strict";
-const FASSUNG = "2026-12-08 a";
+const FASSUNG = "2026-12-09 a";
 const TZ = "Europe/Luxembourg";
 const KEINE_ERG = ["U7", "U9", "U11", "WU11"];
 const MERK = "fcjj_v1_";
@@ -353,7 +353,7 @@ const merk = {
 // ---- Sprache (Deutsch / English) ----
 const TEXTE = {
   de: { cup: "Pokal", friendly: "Freundschaft", abgebr: "abgebr.", gespielt: "gespielt", offen: "offen", spieltag: "Spieltag",
-    forfait: "Forfait", stGewFF: "Durch Forfait (FF) gewonnen", stVerlFF: "Durch Forfait (FF) verloren", stFF: "Forfait (FF)", stGewTisch: "Am grünen Tisch gewonnen", stVerlTisch: "Am grünen Tisch verloren", stArrete: "Spiel abgebrochen bzw. annulliert (FLF)", stSE: "Ergebnis laut SportEasy, noch nicht von der FLF bestätigt", stTausch: "Heim und Auswärts getauscht (laut SportEasy)", seAnders: (se, flf) => `Anders in SportEasy: ${se} (FLF: ${flf})`, seFehlt: "Dieses Spiel fehlt in SportEasy", seNur: "Nur in SportEasy", seNurInfo: "Diese Spiele stehen in SportEasy, aber nicht im FLF-Kalender.", abgesagt: "Abgesagt (laut SportEasy)", kalt: "Es wird kalt – bitte warm anziehen (Jacke, Mütze, Handschuhe)!", sehrKalt: "Sehr kalt – bitte richtig warm anziehen: Jacke, Mütze, Handschuhe und eine warme Schicht drunter!", amTisch: n => `Am grünen Tisch gewonnen: ${n}`, laeuft: "Spiel läuft", heute: "Heute Spieltag! ⚽", morgen: "Morgen Spieltag! ⚽", zeitOffen: "Uhrzeit offen",
+    forfait: "Forfait", stGewFF: "Durch Forfait (FF) gewonnen", stVerlFF: "Durch Forfait (FF) verloren", stFF: "Forfait (FF)", stGewTisch: "Am grünen Tisch gewonnen", stVerlTisch: "Am grünen Tisch verloren", stArrete: "Spiel abgebrochen bzw. annulliert (FLF)", stSE: "Ergebnis laut SportEasy, noch nicht von der FLF bestätigt", stTausch: "Heim und Auswärts getauscht (laut SportEasy)", turnierplan: "Spielplan & Ergebnisse", seAnders: (se, flf) => `Anders in SportEasy: ${se} (FLF: ${flf})`, seFehlt: "Dieses Spiel fehlt in SportEasy", seNur: "Nur in SportEasy", seNurInfo: "Diese Spiele stehen in SportEasy, aber nicht im FLF-Kalender.", abgesagt: "Abgesagt (laut SportEasy)", kalt: "Es wird kalt – bitte warm anziehen (Jacke, Mütze, Handschuhe)!", sehrKalt: "Sehr kalt – bitte richtig warm anziehen: Jacke, Mütze, Handschuhe und eine warme Schicht drunter!", amTisch: n => `Am grünen Tisch gewonnen: ${n}`, laeuft: "Spiel läuft", heute: "Heute Spieltag! ⚽", morgen: "Morgen Spieltag! ⚽", zeitOffen: "Uhrzeit offen",
     ca: "ca. ", uhr: " Uhr", heim: "🏠 Heimspiel gegen ", aus: "✈️ Auswärts bei ", tabelle: "Tabelle",
     kopf: ["Mannschaft", "Sp", "S", "U", "N", "Tore", "Pkt"], ohneTag: "Ohne Spieltag", naechste: "Nächste Spiele",
     keineTermine: "Noch keine Termine.", ergebnisse: "Unsere Ergebnisse", alleKlasse: "Alle Spiele der Klasse", frueher: "Früher: ",
@@ -429,7 +429,7 @@ const TEXTE = {
     natiNaechste: "Nächste Länderspiele", natiErg: "Letzte Ergebnisse", natiUnter: "Nationalmannschaft", gruppe: "Gruppe",
     natiQuelle: "Länderspiele von FuPa", natiKeine: "Im Moment sind keine Länderspiele angesetzt." },
   en: { cup: "Cup", friendly: "Friendly", abgebr: "aband.", gespielt: "played", offen: "TBC", spieltag: "Matchday",
-    forfait: "Forfeit", stGewFF: "Won by forfeit (FF)", stVerlFF: "Lost by forfeit (FF)", stFF: "Forfeit (FF)", stGewTisch: "Won by decision", stVerlTisch: "Lost by decision", stArrete: "Match abandoned or cancelled (FLF)", stSE: "Score from SportEasy, not yet confirmed by the FLF", stTausch: "Home and away switched (according to SportEasy)", seAnders: (se, flf) => `Different in SportEasy: ${se} (FLF: ${flf})`, seFehlt: "This game is missing in SportEasy", seNur: "Only in SportEasy", seNurInfo: "These games are in SportEasy but not in the FLF calendar.", abgesagt: "Cancelled (according to SportEasy)", kalt: "It’s going to be cold – please wear warm clothes (jacket, hat, gloves)!", sehrKalt: "Very cold – please dress really warm: jacket, hat, gloves and an extra warm layer!", amTisch: n => `Won by decision: ${n}`, laeuft: "Match in progress", heute: "Match day today! ⚽", morgen: "Match day tomorrow! ⚽", zeitOffen: "Kick-off time TBC",
+    forfait: "Forfeit", stGewFF: "Won by forfeit (FF)", stVerlFF: "Lost by forfeit (FF)", stFF: "Forfeit (FF)", stGewTisch: "Won by decision", stVerlTisch: "Lost by decision", stArrete: "Match abandoned or cancelled (FLF)", stSE: "Score from SportEasy, not yet confirmed by the FLF", stTausch: "Home and away switched (according to SportEasy)", turnierplan: "Game plan & results", seAnders: (se, flf) => `Different in SportEasy: ${se} (FLF: ${flf})`, seFehlt: "This game is missing in SportEasy", seNur: "Only in SportEasy", seNurInfo: "These games are in SportEasy but not in the FLF calendar.", abgesagt: "Cancelled (according to SportEasy)", kalt: "It’s going to be cold – please wear warm clothes (jacket, hat, gloves)!", sehrKalt: "Very cold – please dress really warm: jacket, hat, gloves and an extra warm layer!", amTisch: n => `Won by decision: ${n}`, laeuft: "Match in progress", heute: "Match day today! ⚽", morgen: "Match day tomorrow! ⚽", zeitOffen: "Kick-off time TBC",
     ca: "approx. ", uhr: "", heim: "🏠 Home vs ", aus: "✈️ Away at ", tabelle: "Table",
     kopf: ["Team", "P", "W", "D", "L", "Goals", "Pts"], ohneTag: "No matchday", naechste: "Upcoming matches",
     keineTermine: "No fixtures yet.", ergebnisse: "Our results", alleKlasse: "All matches in this division", frueher: "Earlier: ",
@@ -505,7 +505,7 @@ const TEXTE = {
     natiNaechste: "Upcoming internationals", natiErg: "Recent results", natiUnter: "National team", gruppe: "Group",
     natiQuelle: "International matches from FuPa", natiKeine: "No international matches scheduled at the moment." },
   fr: { cup: "Coupe", friendly: "Amical", abgebr: "arrêté", gespielt: "joué", offen: "à fixer", spieltag: "Journée",
-    forfait: "Forfait", stGewFF: "Gagné par forfait (FF)", stVerlFF: "Perdu par forfait (FF)", stFF: "Forfait (FF)", stGewTisch: "Gagné sur tapis vert", stVerlTisch: "Perdu sur tapis vert", stArrete: "Match arrêté ou annulé (FLF)", stSE: "Score selon SportEasy, pas encore confirmé par la FLF", stTausch: "Domicile et extérieur inversés (selon SportEasy)", seAnders: (se, flf) => `Différent dans SportEasy : ${se} (FLF : ${flf})`, seFehlt: "Ce match manque dans SportEasy", seNur: "Seulement dans SportEasy", seNurInfo: "Ces matchs sont dans SportEasy, mais pas dans le calendrier FLF.", abgesagt: "Annulé (selon SportEasy)", kalt: "Il va faire froid – pensez à bien vous couvrir (veste, bonnet, gants) !", sehrKalt: "Très froid – habillez-vous bien chaudement : veste, bonnet, gants et une couche chaude en dessous !", amTisch: n => `Gagné sur tapis vert : ${n}`, laeuft: "Match en cours", heute: "Jour de match aujourd'hui ! ⚽", morgen: "Jour de match demain ! ⚽", zeitOffen: "Heure à fixer",
+    forfait: "Forfait", stGewFF: "Gagné par forfait (FF)", stVerlFF: "Perdu par forfait (FF)", stFF: "Forfait (FF)", stGewTisch: "Gagné sur tapis vert", stVerlTisch: "Perdu sur tapis vert", stArrete: "Match arrêté ou annulé (FLF)", stSE: "Score selon SportEasy, pas encore confirmé par la FLF", stTausch: "Domicile et extérieur inversés (selon SportEasy)", turnierplan: "Programme & résultats", seAnders: (se, flf) => `Différent dans SportEasy : ${se} (FLF : ${flf})`, seFehlt: "Ce match manque dans SportEasy", seNur: "Seulement dans SportEasy", seNurInfo: "Ces matchs sont dans SportEasy, mais pas dans le calendrier FLF.", abgesagt: "Annulé (selon SportEasy)", kalt: "Il va faire froid – pensez à bien vous couvrir (veste, bonnet, gants) !", sehrKalt: "Très froid – habillez-vous bien chaudement : veste, bonnet, gants et une couche chaude en dessous !", amTisch: n => `Gagné sur tapis vert : ${n}`, laeuft: "Match en cours", heute: "Jour de match aujourd'hui ! ⚽", morgen: "Jour de match demain ! ⚽", zeitOffen: "Heure à fixer",
     ca: "vers ", uhr: "", heim: "🏠 À domicile contre ", aus: "✈️ À l'extérieur à ", tabelle: "Classement",
     kopf: ["Équipe", "J", "G", "N", "P", "Buts", "Pts"], ohneTag: "Sans journée", naechste: "Prochains matchs",
     keineTermine: "Pas encore de dates.", ergebnisse: "Nos résultats", alleKlasse: "Tous les matchs de la division", frueher: "Avant : ",
@@ -1768,7 +1768,8 @@ const EVENTS = [
   ...[
     ["2026-12-05", "", 1, ["U9", "U11"]],
     // 12.12. in Junglinster, Hall sportif Op Freinen: Heimturnier, deshalb auch in der Übersicht (vom Verein, 04.12.2026)
-    ["2026-12-12", "", 1, ["U9", "U11"], "Hall sportif Op Freinen, Junglinster"],
+    ["2026-12-12", "", 1, ["U9", "U11"], "Hall sportif Op Freinen, Junglinster",
+      { url: "https://www.meinturnierplan.de/c/tmv4sb7a/lalux-u11-2026-junglinster/", kats: ["U11"], name: "U11" }],   // Spielplan & Ergebnisse U11 (vom Verein, 09.12.2026)
     // 02.01. MIN ebenfalls in Junglinster, Hall sportif Op Freinen (vom Verein, 04.12.2026)
     ["2027-01-02", "", 1, ["U13"], "Hall sportif Op Freinen, Junglinster"],
     ["2027-01-09", "2027-01-10", 2, ["U11"]], ["2027-01-09", "2027-01-10", 1, ["WU13"]],
@@ -1777,13 +1778,13 @@ const EVENTS = [
     ["2027-01-30", "2027-01-31", 3, ["U11"]], ["2027-01-30", "2027-01-31", 2, ["WU13"]],
     ["2027-02-06", "2027-02-07", 3, ["U9", "U13"]], ["2027-02-06", "2027-02-07", 2, ["WU11"]],
     ["2027-02-20", "", 0, ["U11", "WU11", "WU13"]], ["2027-02-21", "", 0, ["U9", "U13"]],
-  ].map(([von, bis, runde, kats, ort]) => ({ von, bis: bis || undefined, icon: "🏟️", nurTeam: !ort, kats,
+  ].map(([von, bis, runde, kats, ort, link]) => ({ von, bis: bis || undefined, icon: "🏟️", nurTeam: !ort, kats, link,
     fuer: kats.map(k => ({ U9: "PUP", U11: "POU", U13: "MIN" })[k] || k).join(" · "),
     t: runde ? { de: `LALUX Indoor Cup · ${runde}. Runde`, en: `LALUX Indoor Cup · Round ${runde}`, fr: `LALUX Indoor Cup · ${runde === 1 ? "1er" : runde + "e"} tour` }
       : { de: "LALUX Indoor Cup · Finale", en: "LALUX Indoor Cup · Final", fr: "LALUX Indoor Cup · Finale" },
     zusatz: ort ? { de: `📍 Bei uns: ${ort}`, en: `📍 At home: ${ort}`, fr: `📍 Chez nous : ${ort}` }
       : runde === 1 ? undefined : { de: "Für die qualifizierten Mannschaften", en: "For the qualified teams", fr: "Pour les équipes qualifiées" },
-    chat: ort ? `Der LALUX Indoor Cup findet am ${von.split("-").reverse().join(".")} in Junglinster statt, in der Sporthalle (Hall sportif) Op Freinen (1, op de Freinen). Genaue Uhrzeiten kommen über SportEasy; Fragen an jeunes@fcjj.lu (vom Verein, 04.12.2026).` : undefined })),
+    chat: ort ? `Der LALUX Indoor Cup findet am ${von.split("-").reverse().join(".")} in Junglinster statt, in der Sporthalle (Hall sportif) Op Freinen (1, op de Freinen). Genaue Uhrzeiten kommen über SportEasy; Fragen an jeunes@fcjj.lu (vom Verein, 04.12.2026).${link ? ` Spielplan und Ergebnisse (${link.name}): ${link.url}` : ""}` : undefined })),
 ];
 const sprachText = x => typeof x === "string" ? x : x?.[LANG] || x?.fr || "";
 function eventDatum(e) {
@@ -1821,7 +1822,7 @@ const eventAmTag = tag => EVENTS.filter(e => e.von <= tag && tag <= (e.bis || e.
 function eventZeile(e, now, mitBis = true, kat = null) {
   const n = tageBis(tagKey(now), e.von);
   const wann = e.von <= tagKey(now) ? T().bis(0) : n <= 60 ? T().bis(n) : "";
-  return `<li class="event"><span class="evt">${e.icon || "🏆"} ${esc(sprachText(e.t))}</span><span class="evd">${esc(eventDatum(e))}${mitBis && wann ? ` · ${esc(wann)}` : ""}</span>${e.fuer ? `<span class="evf">${esc(T().fuer)} ${esc(e.fuer)}</span>` : ""}${e.zusatz ? `<span class="evd">${esc(sprachText(e.zusatz))}</span>` : ""}${e.zeiten && kat && e.zeiten[kat] ? `<span class="evd"><b>${esc(sprachText(e.zeitenText))}: ${esc(e.zeiten[kat])}</b></span>` : e.zeitenAlle && !kat ? `<span class="evd">${esc(e.zeitenAlle)}</span>` : ""}</li>`;
+  return `<li class="event"><span class="evt">${e.icon || "🏆"} ${esc(sprachText(e.t))}</span><span class="evd">${esc(eventDatum(e))}${mitBis && wann ? ` · ${esc(wann)}` : ""}</span>${e.fuer ? `<span class="evf">${esc(T().fuer)} ${esc(e.fuer)}</span>` : ""}${e.zusatz ? `<span class="evd">${esc(sprachText(e.zusatz))}</span>` : ""}${e.link && (!kat || !e.link.kats || e.link.kats.includes(kat)) ? `<span class="evd"><a href="${esc(e.link.url)}" target="_blank" rel="noopener">📋 ${esc(T().turnierplan)}${e.link.name && !kat ? " " + esc(e.link.name) : ""} ↗</a></span>` : ""}${e.zeiten && kat && e.zeiten[kat] ? `<span class="evd"><b>${esc(sprachText(e.zeitenText))}: ${esc(e.zeiten[kat])}</b></span>` : e.zeitenAlle && !kat ? `<span class="evd">${esc(e.zeitenAlle)}</span>` : ""}</li>`;
 }
 function eventsKarte(now, kat) {
   const liste = kommendeEvents(now).filter(e => kat ? (e.kats || []).includes(kat) : !e.nurTeam);
