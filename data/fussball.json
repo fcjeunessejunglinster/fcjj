@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T04:49:33.134Z",
+ "stand": "2026-12-09T11:18:25.014Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -23028,26 +23028,6 @@
      "ort": "Terrain 2 (Junglinster, synth.)"
     },
     {
-     "id": 6253052,
-     "d": "2026-12-13T11:00:00+01:00",
-     "tag": 5,
-     "h": {
-      "id": 46034,
-      "n": "ENT Région Moselle",
-      "c": 1000426
-     },
-     "a": {
-      "id": 45148,
-      "n": "US Sandweiler",
-      "c": 500105
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain Jos Durbach (Bous, synth.)"
-    },
-    {
      "id": 6253053,
      "d": "2026-12-13T11:00:00+01:00",
      "tag": 5,
@@ -23086,6 +23066,26 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
+    },
+    {
+     "id": 6253052,
+     "d": "2026-12-16T17:30:00+01:00",
+     "tag": 5,
+     "h": {
+      "id": 46034,
+      "n": "ENT Région Moselle",
+      "c": 1000426
+     },
+     "a": {
+      "id": 45148,
+      "n": "US Sandweiler",
+      "c": 500105
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain Jos Durbach (Bous, synth.)"
     }
    ],
    "start": "2026-11-15T11:00:00+01:00"
@@ -23869,6 +23869,27 @@
      "ort": "Terrain 2 (Kehlen, synth.)"
     },
     {
+     "id": 3300043,
+     "d": "2026-12-06T00:00:01+01:00",
+     "tag": 4,
+     "h": {
+      "id": 46231,
+      "n": "Avenir Beggen",
+      "c": 500005
+     },
+     "a": {
+      "id": 44742,
+      "n": "Jeunesse Junglinster",
+      "c": 500062
+     },
+     "hs": 3,
+     "as": 0,
+     "gespielt": true,
+     "forfait": true,
+     "bem": "FF",
+     "ort": "Terrain 2 (Beggen, synth.)"
+    },
+    {
      "id": 3300041,
      "d": "2026-12-06T14:00:00+01:00",
      "tag": 4,
@@ -23887,26 +23908,6 @@
      "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Hobscheid)"
-    },
-    {
-     "id": 3300043,
-     "d": "2026-12-06T14:00:00+01:00",
-     "tag": 4,
-     "h": {
-      "id": 46231,
-      "n": "Avenir Beggen",
-      "c": 500005
-     },
-     "a": {
-      "id": 44742,
-      "n": "Jeunesse Junglinster",
-      "c": 500062
-     },
-     "hs": 3,
-     "as": 0,
-     "gespielt": true,
-     "forfait": false,
-     "ort": "Terrain 2 (Beggen, synth.)"
     },
     {
      "id": 3300042,
