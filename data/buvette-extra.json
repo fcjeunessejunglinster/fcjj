@@ -1,7 +1,23 @@
 {
  "_info": "Zusätzliche Buvette-Schichten ohne FLF-Spiel (Turniere, Events). id ohne Buchstaben am Ende = 2 Personen (darf nicht mit einem Jugendspiel zur selben Anstoßzeit zusammenfallen). Von App und Worker gelesen.",
  "schichten": [
-  { "id": "20261212-0800", "von": "2026-12-12T08:00:00+01:00", "bis": "2026-12-12T10:30:00+01:00", "titel": "🏟️ LALUX Indoor Cup", "ort": "Hall sportif Op Freinen" },
-  { "id": "20261212-1030", "von": "2026-12-12T10:30:00+01:00", "bis": "2026-12-12T13:00:00+01:00", "titel": "🏟️ LALUX Indoor Cup", "ort": "Hall sportif Op Freinen" }
- ]
+  {
+   "id": "20261212-0800",
+   "von": "2026-12-12T08:00:00+01:00",
+   "bis": "2026-12-12T10:30:00+01:00",
+   "titel": "🏟️ LALUX Indoor Cup",
+   "ort": "Hall sportif Op Freinen"
+  },
+  {
+   "id": "20261212-1030",
+   "von": "2026-12-12T10:30:00+01:00",
+   "bis": "2026-12-12T13:00:00+01:00",
+   "titel": "🏟️ LALUX Indoor Cup",
+   "ort": "Hall sportif Op Freinen"
+  }
+ ],
+ "_max": "Abweichende Personenzahl je Schicht-ID (z. B. Pokalspiel). Von App und Worker gelesen.",
+ "max": {
+  "20261211-2000r": 2
+ }
 }

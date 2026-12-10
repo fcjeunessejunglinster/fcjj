@@ -207,7 +207,8 @@ export async function live(req, env) {
 // Öffentlich sieht man nur, wie viele Plätze belegt sind; Namen und Telefon sieht nur der Verein unter
 // /buvette/liste?key=<BUVETTE_KEY> (Secret im Worker). Speicher: KV-Binding PUSH, Schlüssel buvette:<Schicht-ID>.
 const BUVETTE_MAX = 2, BUVETTE_MAX_SEN = 3, BUVETTE_PRO_TAG = 8;   // Seniors/Réserves: 3 Personen (23.11.2026)
-const bMax = id => String(id).endsWith("s") ? BUVETTE_MAX_SEN : /[re]$/.test(String(id)) ? 1 : BUVETTE_MAX;   // Réserves, SCO, CAD, JUN, WU15: 1 Person
+let BUV_MAX_X = {};   // abweichende Personenzahl aus data/buvette-extra.json → "max" (z. B. Pokalspiel; vom Verein, 10.12.2026)
+const bMax = id => BUV_MAX_X[id] ? BUV_MAX_X[id] : String(id).endsWith("s") ? BUVETTE_MAX_SEN : /[re]$/.test(String(id)) ? 1 : BUVETTE_MAX;   // Réserves, SCO, CAD, JUN, WU15: 1 Person
 const DATEN_URL = "https://fcjeunessejunglinster.github.io/fcjj/data/fussball.json";
 const bCors = { "access-control-allow-origin": ORIGIN, "access-control-allow-methods": "GET, POST, OPTIONS",
   "access-control-allow-headers": "content-type", "access-control-max-age": "86400" };
@@ -274,7 +275,11 @@ function seHeimTausch(d, seSpiele) {
 }
 // Zusätzliche Schichten (Turniere, Events) aus dem Repo: neue Schichten brauchen kein neues Deploy (vom Verein, 08.12.2026)
 async function buvExtra() {
-  try { const r = await fetch(DATEN_URL.replace("fussball.json", "buvette-extra.json"), { cf: { cacheTtl: 300, cacheEverything: true } }); return r.ok ? (await r.json()).schichten || [] : []; } catch (e) { return []; }
+  try {
+    const r = await fetch(DATEN_URL.replace("fussball.json", "buvette-extra.json"), { cf: { cacheTtl: 300, cacheEverything: true } });
+    if (!r.ok) return [];
+    const j = await r.json(); BUV_MAX_X = j.max || {}; return j.schichten || [];
+  } catch (e) { return []; }
 }
 async function buvetteSchicht(id, env) {
   const r = await fetch(DATEN_URL, { cf: { cacheTtl: 300, cacheEverything: true } });
@@ -312,12 +317,13 @@ export async function buvette(req, env, pfad) {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: bCors });
   if (!env.PUSH) return bJson({ fehler: "aus" }, 503);
   const url = new URL(req.url);
+  await buvExtra();   // lädt auch BUV_MAX_X
   if (pfad === "/buvette/liste") return buvetteListe(env, url);
   if (req.method === "GET") {   // Belegung: ?ids=1,2,3 → { "1": 1, "2": 0 … }
     const ids = (url.searchParams.get("ids") || "").split(",").filter(x => /^\d{8}-\d{4}[sre]?$/.test(x)).slice(0, 80);
     const aus = {};
     await Promise.all(ids.map(async id => { aus[id] = (await bLaden(env, id))?.leute?.length || 0; }));
-    return bJson({ belegt: aus, max: BUVETTE_MAX, maxSen: BUVETTE_MAX_SEN });
+    return bJson({ belegt: aus, max: BUVETTE_MAX, maxSen: BUVETTE_MAX_SEN, maxId: BUV_MAX_X });
   }
   if (req.method !== "POST") return bJson({ fehler: "methode" }, 405);
   if ((req.headers.get("origin") || "") !== ORIGIN) return bJson({ fehler: "herkunft" }, 403);
