@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T19:18:16.948Z",
+ "stand": "2026-12-10T20:18:32.526Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -22366,13 +22366,13 @@
      "pl": 2,
      "id": 45973,
      "n": "Atert Bissen",
-     "sp": 4,
-     "s": 3,
+     "sp": 5,
+     "s": 4,
      "u": 0,
      "nl": 1,
-     "t": 13,
+     "t": 16,
      "g": 9,
-     "pkt": 9
+     "pkt": 12
     },
     {
      "pl": 3,
@@ -22414,12 +22414,12 @@
      "pl": 6,
      "id": 46080,
      "n": "ENT Steinsel/Walferdange",
-     "sp": 4,
+     "sp": 5,
      "s": 0,
      "u": 0,
-     "nl": 4,
+     "nl": 5,
      "t": 1,
-     "g": 43,
+     "g": 46,
      "pkt": 0
     }
    ],
@@ -22678,9 +22678,9 @@
       "n": "ENT Steinsel/Walferdange",
       "c": 500113
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Klengbousbierg 2 (Bissen, synth.)"
     },
@@ -24789,13 +24789,13 @@
      "pl": 1,
      "id": 44738,
      "n": "Jeunesse Junglinster I",
-     "sp": 4,
-     "s": 3,
+     "sp": 5,
+     "s": 4,
      "u": 1,
      "nl": 0,
-     "t": 26,
+     "t": 31,
      "g": 5,
-     "pkt": 10
+     "pkt": 13
     },
     {
      "pl": 2,
@@ -24825,12 +24825,12 @@
      "pl": 4,
      "id": 44755,
      "n": "Victoria Rosport I",
-     "sp": 4,
+     "sp": 5,
      "s": 1,
      "u": 2,
-     "nl": 1,
+     "nl": 2,
      "t": 6,
-     "g": 4,
+     "g": 9,
      "pkt": 5
     },
     {
