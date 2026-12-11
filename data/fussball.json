@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T06:05:06.352Z",
+ "stand": "2026-12-11T17:18:18.330Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -24717,6 +24717,27 @@
      "ort": "Terrain 2 (Lorentzweiler, synth.)"
     },
     {
+     "id": 6324052,
+     "d": "2026-12-12T00:00:01+01:00",
+     "tag": 5,
+     "h": {
+      "id": 46189,
+      "n": "CS Grevenmacher",
+      "c": 500050
+     },
+     "a": {
+      "id": 46758,
+      "n": "ENT Ënnersauer-Mëllerdall II",
+      "c": 500103
+     },
+     "hs": 3,
+     "as": 0,
+     "gespielt": true,
+     "forfait": true,
+     "bem": "FF",
+     "ort": "Terrain 2 (Grevenmacher, synth.)"
+    },
+    {
      "id": 6324053,
      "d": "2026-12-12T15:00:00+01:00",
      "tag": 5,
@@ -24735,26 +24756,6 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Stade Henri Bausch (Steinsel, synth.)"
-    },
-    {
-     "id": 6324052,
-     "d": "2026-12-12T16:30:00+01:00",
-     "tag": 5,
-     "h": {
-      "id": 46189,
-      "n": "CS Grevenmacher",
-      "c": 500050
-     },
-     "a": {
-      "id": 46758,
-      "n": "ENT Ënnersauer-Mëllerdall II",
-      "c": 500103
-     },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
-     "ort": "Terrain 2 (Grevenmacher, synth.)"
     },
     {
      "id": 6324051,
