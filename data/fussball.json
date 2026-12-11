@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T22:18:30.124Z",
+ "stand": "2026-12-11T23:20:20.887Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -17049,9 +17049,9 @@
       "n": "US Rumelange",
       "c": 500104
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 4,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
     },
