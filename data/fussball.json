@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T20:48:22.238Z",
+ "stand": "2026-12-12T22:33:32.202Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -4324,27 +4324,27 @@
     },
     {
      "pl": 9,
-     "id": 45520,
-     "n": "Daring Echternach",
-     "sp": 9,
+     "id": 46341,
+     "n": "FC Bastendorf 47 I",
+     "sp": 10,
      "s": 3,
-     "u": 0,
+     "u": 1,
      "nl": 6,
-     "t": 13,
-     "g": 32,
-     "pkt": 9
+     "t": 31,
+     "g": 39,
+     "pkt": 10
     },
     {
      "pl": 10,
-     "id": 46341,
-     "n": "FC Bastendorf 47 I",
-     "sp": 9,
-     "s": 2,
-     "u": 1,
-     "nl": 6,
-     "t": 27,
-     "g": 38,
-     "pkt": 7
+     "id": 45520,
+     "n": "Daring Echternach",
+     "sp": 10,
+     "s": 3,
+     "u": 0,
+     "nl": 7,
+     "t": 14,
+     "g": 36,
+     "pkt": 9
     },
     {
      "pl": 11,
@@ -24836,27 +24836,27 @@
     },
     {
      "pl": 5,
-     "id": 45396,
-     "n": "FC Koeppchen Wormeldange",
-     "sp": 4,
-     "s": 0,
-     "u": 2,
-     "nl": 2,
-     "t": 7,
-     "g": 9,
-     "pkt": 2
+     "id": 46192,
+     "n": "CS Grevenmacher I",
+     "sp": 5,
+     "s": 1,
+     "u": 0,
+     "nl": 4,
+     "t": 9,
+     "g": 24,
+     "pkt": 3
     },
     {
      "pl": 6,
-     "id": 46192,
-     "n": "CS Grevenmacher I",
-     "sp": 4,
+     "id": 45396,
+     "n": "FC Koeppchen Wormeldange",
+     "sp": 5,
      "s": 0,
-     "u": 0,
-     "nl": 4,
-     "t": 2,
-     "g": 21,
-     "pkt": 0
+     "u": 2,
+     "nl": 3,
+     "t": 10,
+     "g": 16,
+     "pkt": 2
     }
    ],
    "spiele": [
