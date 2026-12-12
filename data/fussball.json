@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T20:18:32.688Z",
+ "stand": "2026-12-12T20:48:22.238Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -5548,9 +5548,9 @@
       "n": "FC Bastendorf 47 I",
       "c": 500003
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 4,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Breil (Echternach, synth.)"
     },
