@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T17:18:30.762Z",
+ "stand": "2026-12-12T17:48:54.317Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -24346,9 +24346,9 @@
       "n": "US Hostert II",
       "c": 500059
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 0,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Gaston Diderich (Luxembourg, synth.)"
     },
