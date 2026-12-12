@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T19:18:27.465Z",
+ "stand": "2026-12-12T20:18:32.688Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -24056,6 +24056,18 @@
     },
     {
      "pl": 4,
+     "id": 46003,
+     "n": "Yellow Boys Weiler-la-Tour I",
+     "sp": 5,
+     "s": 2,
+     "u": 1,
+     "nl": 2,
+     "t": 15,
+     "g": 13,
+     "pkt": 7
+    },
+    {
+     "pl": 5,
      "id": 44734,
      "n": "Jeunesse Junglinster I",
      "sp": 5,
@@ -24067,27 +24079,15 @@
      "pkt": 6
     },
     {
-     "pl": 5,
-     "id": 46003,
-     "n": "Yellow Boys Weiler-la-Tour I",
-     "sp": 4,
-     "s": 1,
-     "u": 1,
-     "nl": 2,
-     "t": 10,
-     "g": 12,
-     "pkt": 4
-    },
-    {
      "pl": 6,
      "id": 45769,
      "n": "ENT Izeg/Sandweiler I",
-     "sp": 4,
+     "sp": 5,
      "s": 1,
      "u": 0,
-     "nl": 3,
-     "t": 9,
-     "g": 12,
+     "nl": 4,
+     "t": 10,
+     "g": 17,
      "pkt": 3
     }
    ],
@@ -24417,24 +24417,24 @@
      "pl": 2,
      "id": 46219,
      "n": "FC Lorentzweiler",
-     "sp": 4,
-     "s": 3,
+     "sp": 5,
+     "s": 4,
      "u": 0,
      "nl": 1,
-     "t": 30,
-     "g": 8,
-     "pkt": 9
+     "t": 46,
+     "g": 9,
+     "pkt": 12
     },
     {
      "pl": 3,
      "id": 44735,
      "n": "Jeunesse Junglinster II",
-     "sp": 4,
+     "sp": 5,
      "s": 2,
      "u": 1,
-     "nl": 1,
-     "t": 13,
-     "g": 10,
+     "nl": 2,
+     "t": 14,
+     "g": 26,
      "pkt": 7
     },
     {
@@ -24771,9 +24771,9 @@
       "n": "FC Lorentzweiler",
       "c": 500071
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 16,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
     }
@@ -25154,9 +25154,9 @@
       "n": "CS Grevenmacher I",
       "c": 500050
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 7,
+     "gespielt": true,
      "forfait": false,
      "ort": "Am Ga (Wormeldange, synth.)"
     }
