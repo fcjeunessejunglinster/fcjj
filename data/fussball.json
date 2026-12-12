@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T15:33:39.103Z",
+ "stand": "2026-12-12T16:18:56.931Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -23130,6 +23130,18 @@
     },
     {
      "pl": 2,
+     "id": 46357,
+     "n": "ENT Biwer/Berbourg/UMW",
+     "sp": 5,
+     "s": 3,
+     "u": 1,
+     "nl": 1,
+     "t": 22,
+     "g": 13,
+     "pkt": 10
+    },
+    {
+     "pl": 3,
      "id": 45382,
      "n": "ENT Walferdange/Lintgen/Steinsel",
      "sp": 4,
@@ -23141,7 +23153,7 @@
      "pkt": 9
     },
     {
-     "pl": 3,
+     "pl": 4,
      "id": 44732,
      "n": "Jeunesse Junglinster",
      "sp": 4,
@@ -23150,18 +23162,6 @@
      "nl": 1,
      "t": 19,
      "g": 8,
-     "pkt": 7
-    },
-    {
-     "pl": 4,
-     "id": 46357,
-     "n": "ENT Biwer/Berbourg/UMW",
-     "sp": 4,
-     "s": 2,
-     "u": 1,
-     "nl": 1,
-     "t": 16,
-     "g": 13,
      "pkt": 7
     },
     {
@@ -23192,12 +23192,12 @@
      "pl": 7,
      "id": 46518,
      "n": "ENT Feulen/Grevels/Heiderscheid",
-     "sp": 4,
+     "sp": 5,
      "s": 0,
      "u": 0,
-     "nl": 4,
+     "nl": 5,
      "t": 4,
-     "g": 28,
+     "g": 34,
      "pkt": 0
     }
    ],
@@ -23518,9 +23518,9 @@
       "n": "ENT Biwer/Berbourg/UMW",
       "c": 500013
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 0,
+     "as": 6,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain In Bertzent (Niederfeulen, synth.)"
     },
@@ -24800,27 +24800,27 @@
     },
     {
      "pl": 2,
-     "id": 46353,
-     "n": "ENT Biwer/Berbourg/UMW I",
-     "sp": 4,
+     "id": 46022,
+     "n": "Union Remich/Bous I",
+     "sp": 5,
      "s": 3,
-     "u": 0,
+     "u": 1,
      "nl": 1,
-     "t": 9,
-     "g": 8,
-     "pkt": 9
+     "t": 13,
+     "g": 14,
+     "pkt": 10
     },
     {
      "pl": 3,
-     "id": 46022,
-     "n": "Union Remich/Bous I",
-     "sp": 4,
-     "s": 2,
-     "u": 1,
-     "nl": 1,
+     "id": 46353,
+     "n": "ENT Biwer/Berbourg/UMW I",
+     "sp": 5,
+     "s": 3,
+     "u": 0,
+     "nl": 2,
      "t": 10,
-     "g": 13,
-     "pkt": 7
+     "g": 11,
+     "pkt": 9
     },
     {
      "pl": 4,
@@ -25171,6 +25171,30 @@
    "tabelle": [
     {
      "pl": 1,
+     "id": 45896,
+     "n": "US Hostert II",
+     "sp": 5,
+     "s": 4,
+     "u": 1,
+     "nl": 0,
+     "t": 16,
+     "g": 9,
+     "pkt": 13
+    },
+    {
+     "pl": 2,
+     "id": 44739,
+     "n": "Jeunesse Junglinster II",
+     "sp": 5,
+     "s": 4,
+     "u": 0,
+     "nl": 1,
+     "t": 24,
+     "g": 5,
+     "pkt": 12
+    },
+    {
+     "pl": 3,
      "id": 46367,
      "n": "ENT UMW/Berbourg/Biwer II",
      "sp": 5,
@@ -25180,30 +25204,6 @@
      "t": 25,
      "g": 9,
      "pkt": 10
-    },
-    {
-     "pl": 2,
-     "id": 45896,
-     "n": "US Hostert II",
-     "sp": 4,
-     "s": 3,
-     "u": 1,
-     "nl": 0,
-     "t": 14,
-     "g": 8,
-     "pkt": 10
-    },
-    {
-     "pl": 3,
-     "id": 44739,
-     "n": "Jeunesse Junglinster II",
-     "sp": 4,
-     "s": 3,
-     "u": 0,
-     "nl": 1,
-     "t": 19,
-     "g": 4,
-     "pkt": 9
     },
     {
      "pl": 4,
@@ -25221,24 +25221,24 @@
      "pl": 5,
      "id": 45374,
      "n": "Résidence Walferdange II",
-     "sp": 4,
+     "sp": 5,
      "s": 1,
      "u": 0,
-     "nl": 3,
-     "t": 9,
-     "g": 11,
+     "nl": 4,
+     "t": 10,
+     "g": 16,
      "pkt": 3
     },
     {
      "pl": 6,
      "id": 46169,
      "n": "Alisontia Steinsel II",
-     "sp": 4,
+     "sp": 5,
      "s": 0,
      "u": 0,
-     "nl": 4,
-     "t": 3,
-     "g": 39,
+     "nl": 5,
+     "t": 4,
+     "g": 41,
      "pkt": 0
     }
    ],
