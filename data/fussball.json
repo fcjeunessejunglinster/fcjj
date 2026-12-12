@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T18:18:30.013Z",
+ "stand": "2026-12-12T19:18:27.465Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -24386,9 +24386,9 @@
       "n": "ENT Izeg/Sandweiler I",
       "c": 500061
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 5,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Am Dieltchen (Weiler, synth.)"
     }
