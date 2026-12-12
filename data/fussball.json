@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T06:05:09.997Z",
+ "stand": "2026-12-12T11:33:40.845Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25499,9 +25499,9 @@
       "n": "US Moutfort-Medingen",
       "c": 500085
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 7,
+     "as": 2,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain au Parc (Mertert, synth.)"
     },
