@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T18:18:26.775Z",
+ "stand": "2026-12-13T20:18:32.712Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -23659,27 +23659,27 @@
     },
     {
      "pl": 3,
-     "id": 45465,
-     "n": "FC Mamer 32 II",
-     "sp": 4,
+     "id": 44742,
+     "n": "Jeunesse Junglinster",
+     "sp": 5,
      "s": 2,
-     "u": 0,
+     "u": 1,
      "nl": 2,
-     "t": 12,
-     "g": 12,
-     "pkt": 6
+     "t": 6,
+     "g": 11,
+     "pkt": 7
     },
     {
      "pl": 4,
-     "id": 44742,
-     "n": "Jeunesse Junglinster",
-     "sp": 4,
-     "s": 1,
-     "u": 1,
-     "nl": 2,
-     "t": 5,
-     "g": 11,
-     "pkt": 4
+     "id": 45465,
+     "n": "FC Mamer 32 II",
+     "sp": 5,
+     "s": 2,
+     "u": 0,
+     "nl": 3,
+     "t": 12,
+     "g": 13,
+     "pkt": 6
     },
     {
      "pl": 5,
@@ -24003,9 +24003,9 @@
       "n": "FC Mamer 32 II",
       "c": 500076
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 1,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
     }
