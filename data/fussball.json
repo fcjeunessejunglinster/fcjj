@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T17:18:20.120Z",
+ "stand": "2026-12-13T18:18:26.775Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -23637,24 +23637,24 @@
      "pl": 1,
      "id": 46231,
      "n": "Avenir Beggen",
-     "sp": 4,
-     "s": 4,
+     "sp": 5,
+     "s": 5,
      "u": 0,
      "nl": 0,
-     "t": 21,
+     "t": 23,
      "g": 0,
-     "pkt": 12
+     "pkt": 15
     },
     {
      "pl": 2,
      "id": 44963,
      "n": "Alliance Äischdall Hobscheid-Eischen",
-     "sp": 4,
+     "sp": 5,
      "s": 4,
      "u": 0,
-     "nl": 0,
+     "nl": 1,
      "t": 30,
-     "g": 10,
+     "g": 12,
      "pkt": 12
     },
     {
@@ -23683,27 +23683,27 @@
     },
     {
      "pl": 5,
-     "id": 45328,
-     "n": "FC Kopstal 33",
-     "sp": 4,
-     "s": 0,
-     "u": 1,
-     "nl": 3,
-     "t": 6,
-     "g": 22,
-     "pkt": 1
+     "id": 46309,
+     "n": "FC Kehlen",
+     "sp": 5,
+     "s": 1,
+     "u": 0,
+     "nl": 4,
+     "t": 10,
+     "g": 27,
+     "pkt": 3
     },
     {
      "pl": 6,
-     "id": 46309,
-     "n": "FC Kehlen",
-     "sp": 4,
+     "id": 45328,
+     "n": "FC Kopstal 33",
+     "sp": 5,
      "s": 0,
-     "u": 0,
+     "u": 1,
      "nl": 4,
      "t": 7,
-     "g": 26,
-     "pkt": 0
+     "g": 25,
+     "pkt": 1
     }
    ],
    "spiele": [
@@ -23983,9 +23983,9 @@
       "n": "FC Kopstal 33",
       "c": 500066
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Kehlen, synth.)"
     },
