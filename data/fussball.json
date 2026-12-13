@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T16:19:06.692Z",
+ "stand": "2026-12-13T17:18:20.120Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -23963,9 +23963,9 @@
       "n": "Alliance Äischdall Hobscheid-Eischen",
       "c": 1000281
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Beggen, synth.)"
     },
