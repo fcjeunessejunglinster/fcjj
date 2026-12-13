@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T06:04:54.753Z",
+ "stand": "2026-12-13T12:18:39.805Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -22378,13 +22378,13 @@
      "pl": 3,
      "id": 46415,
      "n": "ENT Red Black Red Star Luxembourg I",
-     "sp": 4,
-     "s": 2,
+     "sp": 5,
+     "s": 3,
      "u": 0,
      "nl": 2,
-     "t": 20,
+     "t": 24,
      "g": 12,
-     "pkt": 6
+     "pkt": 9
     },
     {
      "pl": 4,
@@ -22402,12 +22402,12 @@
      "pl": 5,
      "id": 46426,
      "n": "F91 Dudelange I",
-     "sp": 4,
+     "sp": 5,
      "s": 1,
      "u": 0,
-     "nl": 3,
+     "nl": 4,
      "t": 4,
-     "g": 14,
+     "g": 18,
      "pkt": 3
     },
     {
@@ -22698,9 +22698,9 @@
       "n": "F91 Dudelange I",
       "c": 500030
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Prince Jean (Luxembourg, synth.)"
     },
