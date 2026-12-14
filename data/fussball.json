@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T06:04:52.437Z",
+ "stand": "2026-12-14T10:13:06.384Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -24427,6 +24427,18 @@
     },
     {
      "pl": 3,
+     "id": 45290,
+     "n": "ENT Lintgen/Walferdange/Steinsel II",
+     "sp": 5,
+     "s": 2,
+     "u": 1,
+     "nl": 2,
+     "t": 23,
+     "g": 19,
+     "pkt": 7
+    },
+    {
+     "pl": 4,
      "id": 44735,
      "n": "Jeunesse Junglinster II",
      "sp": 5,
@@ -24438,27 +24450,15 @@
      "pkt": 7
     },
     {
-     "pl": 4,
-     "id": 45290,
-     "n": "ENT Lintgen/Walferdange/Steinsel II",
-     "sp": 4,
-     "s": 1,
-     "u": 1,
-     "nl": 2,
-     "t": 13,
-     "g": 18,
-     "pkt": 4
-    },
-    {
      "pl": 5,
      "id": 46268,
      "n": "ENT Canach/Mensdorf/Munsbach II",
-     "sp": 4,
+     "sp": 5,
      "s": 1,
      "u": 0,
-     "nl": 3,
-     "t": 7,
-     "g": 35,
+     "nl": 4,
+     "t": 8,
+     "g": 45,
      "pkt": 3
     },
     {
@@ -24751,9 +24751,9 @@
       "n": "ENT Canach/Mensdorf/Munsbach II",
       "c": 500019
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 10,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Henri Bausch (Steinsel, synth.)"
     },
@@ -25580,6 +25580,18 @@
     },
     {
      "pl": 3,
+     "id": 44737,
+     "n": "Jeunesse Junglinster III",
+     "sp": 5,
+     "s": 2,
+     "u": 0,
+     "nl": 3,
+     "t": 17,
+     "g": 20,
+     "pkt": 6
+    },
+    {
+     "pl": 4,
      "id": 46116,
      "n": "AS Rupensia Lusitanos Larochette",
      "sp": 4,
@@ -25588,18 +25600,6 @@
      "nl": 3,
      "t": 20,
      "g": 23,
-     "pkt": 3
-    },
-    {
-     "pl": 4,
-     "id": 44737,
-     "n": "Jeunesse Junglinster III",
-     "sp": 4,
-     "s": 1,
-     "u": 0,
-     "nl": 3,
-     "t": 14,
-     "g": 20,
      "pkt": 3
     },
     {
@@ -25618,12 +25618,12 @@
      "pl": 6,
      "id": 46179,
      "n": "Blo-Wäiss Medernach II",
-     "sp": 4,
+     "sp": 5,
      "s": 1,
      "u": 0,
-     "nl": 3,
+     "nl": 4,
      "t": 4,
-     "g": 31,
+     "g": 34,
      "pkt": 3
     }
    ],
@@ -25870,7 +25870,7 @@
     },
     {
      "id": 6358051,
-     "d": "2026-12-12T15:00:00+01:00",
+     "d": "2026-12-12T00:00:01+01:00",
      "tag": 5,
      "h": {
       "id": 46179,
@@ -25882,10 +25882,11 @@
       "n": "Jeunesse Junglinster III",
       "c": 500062
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
-     "forfait": false,
+     "hs": 0,
+     "as": 3,
+     "gespielt": true,
+     "forfait": true,
+     "bem": "FF",
      "ort": "Terrain 2 (Stegen, synth.)"
     },
     {
