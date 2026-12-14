@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T20:18:26.641Z",
+ "stand": "2026-12-14T22:18:27.143Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -17089,9 +17089,9 @@
       "n": "FC Differdange 03",
       "c": 1000189
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 5,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Klengbousbierg 2 (Bissen, synth.)"
     },
@@ -17109,9 +17109,9 @@
       "n": "Young Boys Diekirch",
       "c": 500027
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 5,
+     "as": 2,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Strassen, synth.)"
     },
@@ -17129,9 +17129,9 @@
       "n": "FC Mamer 32",
       "c": 500076
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 5,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain In Bertzent (Niederfeulen, synth.)"
     },
@@ -17149,9 +17149,9 @@
       "n": "Yellow Boys Weiler-la-Tour I",
       "c": 500121
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 1,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade E. Mayrisch II (Esch, synth.)"
     },
