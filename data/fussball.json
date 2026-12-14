@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T10:13:06.384Z",
+ "stand": "2026-12-14T19:19:02.702Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -25903,9 +25903,9 @@
       "n": "AS Rupensia Lusitanos Larochette",
       "c": 500068
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 3,
+     "as": 0,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Lintgen, synth.)"
     },
