@@ -108,6 +108,7 @@ header .innen>div:nth-child(2){min-width:0}
 ul.spiele li.event{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;background:var(--rotHell)}
 li.event .evt{font-weight:800;font-size:17px;color:var(--rot)}
 li.event .evf{font-size:13px;font-weight:700;color:var(--leise);letter-spacing:.03em}
+li.event .evbild{display:block;margin-top:8px}li.event .evbild img{display:block;width:100%;max-width:340px;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
 li.event .evd{font-size:14px;color:var(--text);font-variant-numeric:tabular-nums}
 .events{border:2px solid var(--rot)}
 .raster button.blknopf{padding:5px 4px;position:relative}
@@ -342,7 +343,7 @@ footer{text-align:center;font-size:13px;color:var(--leise);padding:0 14px 30px}
 
 <script>
 "use strict";
-const FASSUNG = "2026-12-15 a";
+const FASSUNG = "2026-12-15 b";
 const TZ = "Europe/Luxembourg";
 const KEINE_ERG = ["U7", "U9", "U11", "WU11"];
 const MERK = "fcjj_v1_";
@@ -1762,7 +1763,9 @@ const EVENTS = [
   { von: "2026-12-03", t: "Kleeschen", icon: "🎅", kats: ["U7", "U9", "U11", "U13", "WU11", "WU13"], fuer: "BAM · PUP · POU · MIN · WU11 · WU13",
     chat: "Accueil Kleeschen à +/- 16h15. Accueil des équipes avec remise des cadeaux (Zeiten geändert am 11.11.2026): Bambinis et Fillettes (Fillettes = WU11) 16h30–16h45 · Pupilles 16h45–17h00 · Poussins 17h00–17h15 · Minimes und WU13 17h15–17h30. Auf dem Kleeschen gibt es Musik, Glühwein, Glühjus (alkoholfrei, für Kinder) und Chili; außerdem wird Pizza verkauft. Weitere Fragen zum Kleeschen an jeunes@fcjj.lu." },
   { von: "2027-01-09", bis: "2027-01-10", t: "WanterCup27", kats: ["U7", "U9", "U11", "U13", "WU11", "WU13"], fuer: "BAM · PUP · POU · MIN · WU11 · WU13",
-    chat: "Zeitplan (vom Verein, 12.11.2026): Samstag, 9. Januar 2027: Pupilles (PUP) ab 9:00 Uhr, Poussins (POU) ab 13:30 Uhr, Minimes (MIN) ab 18:00 Uhr. Sonntag, 10. Januar 2027: Bambinis (BAM) ab 9:00 Uhr, WU11 ab 12:00 Uhr, WU13 ab 16:30 Uhr. Helfer gesucht: Schaffplang zum Eintragen (Aufbau Fr 8.1. 17–19 Uhr, Accueil, Küche, Büro, Kasse, Buvette, Preisverleihung, Aufräumen, Clean-up Mo 11.1. 8–11 Uhr) unter https://fragab.com/zb9vZXmP (vom Verein, 15.12.2026).",
+    chat: "Zeitplan (vom Verein, 12.11.2026): Samstag, 9. Januar 2027: Pupilles (PUP) ab 9:00 Uhr, Poussins (POU) ab 13:30 Uhr, Minimes (MIN) ab 18:00 Uhr. Sonntag, 10. Januar 2027: Bambinis (BAM) ab 9:00 Uhr, WU11 ab 12:00 Uhr, WU13 ab 16:30 Uhr. Helfer gesucht: Schaffplang zum Eintragen (Aufbau Fr 8.1. 17–19 Uhr, Accueil, Küche, Büro, Kasse, Buvette, Preisverleihung, Aufräumen, Clean-up Mo 11.1. 8–11 Uhr) unter https://fragab.com/zb9vZXmP (vom Verein, 15.12.2026). Laut Flyer: WANTER-CUP'27 / SOPI Concept, 15. Ausgabe, im Centre polyvalent Gaston Stein in Junglinster; Samstag U9, U11, U13, Sonntag U7, WU11, WU13; 8 Mannschaften pro Kategorie; Animationen, Getränke und Essen; Kontakt Wantercup@fcjj.lu.",
+    zusatz: { de: "📍 Bei uns: Centre polyvalent Gaston Stein, Junglinster", en: "📍 At home: Centre polyvalent Gaston Stein, Junglinster", fr: "📍 Chez nous : Centre polyvalent Gaston Stein, Junglinster" },
+    bild: "bilder/wantercup27.jpg",   // Flyer (vom Verein, 15.12.2026)
     link: { url: "https://fragab.com/zb9vZXmP", text: { de: "Schaffplang: als Helfer eintragen", en: "Schaffplang: sign up as a volunteer", fr: "Schaffplang : s’inscrire comme bénévole" } } },
   // LALUX Indoor Cup 2026/27 (Calendrier général der FLF, vom Verein 10.11.2026). Nur in den Mannschaften und in der Woche,
   // nicht in der Übersicht „Save the date“ (nurTeam). Ab der 2. Runde nur für Qualifizierte (vom Verein, 10.11.2026). Orte und Uhrzeiten stehen nicht im Kalender.
@@ -1824,7 +1827,7 @@ const eventAmTag = tag => EVENTS.filter(e => e.von <= tag && tag <= (e.bis || e.
 function eventZeile(e, now, mitBis = true, kat = null) {
   const n = tageBis(tagKey(now), e.von);
   const wann = e.von <= tagKey(now) ? T().bis(0) : n <= 60 ? T().bis(n) : "";
-  return `<li class="event"><span class="evt">${e.icon || "🏆"} ${esc(sprachText(e.t))}</span><span class="evd">${esc(eventDatum(e))}${mitBis && wann ? ` · ${esc(wann)}` : ""}</span>${e.fuer ? `<span class="evf">${esc(T().fuer)} ${esc(e.fuer)}</span>` : ""}${e.zusatz ? `<span class="evd">${esc(sprachText(e.zusatz))}</span>` : ""}${e.link && (!kat || !e.link.kats || e.link.kats.includes(kat)) ? `<span class="evd"><a href="${esc(e.link.url)}" target="_blank" rel="noopener">${e.link.text ? "🙋 " + esc(sprachText(e.link.text)) : `📋 ${esc(T().turnierplan)}${e.link.name && !kat ? " " + esc(e.link.name) : ""}`} ↗</a></span>` : ""}${e.zeiten && kat && e.zeiten[kat] ? `<span class="evd"><b>${esc(sprachText(e.zeitenText))}: ${esc(e.zeiten[kat])}</b></span>` : e.zeitenAlle && !kat ? `<span class="evd">${esc(e.zeitenAlle)}</span>` : ""}</li>`;
+  return `<li class="event"><span class="evt">${e.icon || "🏆"} ${esc(sprachText(e.t))}</span><span class="evd">${esc(eventDatum(e))}${mitBis && wann ? ` · ${esc(wann)}` : ""}</span>${e.fuer ? `<span class="evf">${esc(T().fuer)} ${esc(e.fuer)}</span>` : ""}${e.zusatz ? `<span class="evd">${esc(sprachText(e.zusatz))}</span>` : ""}${e.link && (!kat || !e.link.kats || e.link.kats.includes(kat)) ? `<span class="evd"><a href="${esc(e.link.url)}" target="_blank" rel="noopener">${e.link.text ? "🙋 " + esc(sprachText(e.link.text)) : `📋 ${esc(T().turnierplan)}${e.link.name && !kat ? " " + esc(e.link.name) : ""}`} ↗</a></span>` : ""}${e.bild ? `<a class="evbild" href="${esc(e.bild)}" target="_blank" rel="noopener"><img src="${esc(e.bild)}" alt="${esc(sprachText(e.t))} – Flyer" loading="lazy"></a>` : ""}${e.zeiten && kat && e.zeiten[kat] ? `<span class="evd"><b>${esc(sprachText(e.zeitenText))}: ${esc(e.zeiten[kat])}</b></span>` : e.zeitenAlle && !kat ? `<span class="evd">${esc(e.zeitenAlle)}</span>` : ""}</li>`;
 }
 function eventsKarte(now, kat) {
   const liste = kommendeEvents(now).filter(e => kat ? (e.kats || []).includes(kat) : !e.nurTeam);
