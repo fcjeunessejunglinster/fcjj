@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T21:18:21.937Z",
+ "stand": "2026-12-15T22:18:26.577Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -4350,25 +4350,25 @@
      "pl": 11,
      "id": 46107,
      "n": "Jeunesse Schieren",
-     "sp": 9,
+     "sp": 10,
      "s": 1,
-     "u": 2,
+     "u": 3,
      "nl": 6,
-     "t": 20,
-     "g": 39,
-     "pkt": 5
+     "t": 22,
+     "g": 41,
+     "pkt": 6
     },
     {
      "pl": 12,
      "id": 45014,
      "n": "Jeunesse Gilsdorf",
-     "sp": 8,
+     "sp": 9,
      "s": 0,
-     "u": 1,
+     "u": 2,
      "nl": 7,
-     "t": 13,
-     "g": 51,
-     "pkt": 1
+     "t": 15,
+     "g": 53,
+     "pkt": 2
     }
    ],
    "spiele": [
@@ -17169,9 +17169,9 @@
       "n": "Union Titus Pétange I",
       "c": 1000454
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 3,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Mensdorf, synth.)"
     }
@@ -23120,40 +23120,52 @@
      "pl": 1,
      "id": 46225,
      "n": "FC Lorentzweiler",
-     "sp": 5,
+     "sp": 6,
      "s": 5,
      "u": 0,
-     "nl": 0,
-     "t": 31,
-     "g": 8,
+     "nl": 1,
+     "t": 35,
+     "g": 13,
      "pkt": 15
     },
     {
      "pl": 2,
      "id": 44732,
      "n": "Jeunesse Junglinster",
-     "sp": 5,
-     "s": 3,
+     "sp": 6,
+     "s": 4,
      "u": 1,
      "nl": 1,
-     "t": 23,
-     "g": 11,
-     "pkt": 10
+     "t": 28,
+     "g": 15,
+     "pkt": 13
     },
     {
      "pl": 3,
      "id": 46357,
      "n": "ENT Biwer/Berbourg/UMW",
-     "sp": 5,
+     "sp": 6,
      "s": 3,
-     "u": 1,
+     "u": 2,
      "nl": 1,
-     "t": 22,
-     "g": 13,
-     "pkt": 10
+     "t": 24,
+     "g": 15,
+     "pkt": 11
     },
     {
      "pl": 4,
+     "id": 45382,
+     "n": "ENT Walferdange/Lintgen/Steinsel",
+     "sp": 6,
+     "s": 3,
+     "u": 1,
+     "nl": 2,
+     "t": 21,
+     "g": 21,
+     "pkt": 10
+    },
+    {
+     "pl": 5,
      "id": 45920,
      "n": "FC Wiltz 71",
      "sp": 6,
@@ -23162,18 +23174,6 @@
      "nl": 3,
      "t": 15,
      "g": 15,
-     "pkt": 9
-    },
-    {
-     "pl": 5,
-     "id": 45382,
-     "n": "ENT Walferdange/Lintgen/Steinsel",
-     "sp": 5,
-     "s": 3,
-     "u": 0,
-     "nl": 2,
-     "t": 19,
-     "g": 19,
      "pkt": 9
     },
     {
@@ -23578,9 +23578,9 @@
       "n": "ENT Biwer/Berbourg/UMW",
       "c": 500013
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 2,
+     "as": 2,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Walferdange, synth.)"
     },
@@ -23598,9 +23598,9 @@
       "n": "FC Lorentzweiler",
       "c": 500071
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 5,
+     "as": 4,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
     },
