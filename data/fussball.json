@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T01:28:26.095Z",
+ "stand": "2026-12-15T15:00:39.352Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -13568,7 +13568,7 @@
      },
      "hs": null,
      "as": null,
-     "gespielt": false,
+     "gespielt": true,
      "forfait": false,
      "ort": "Parc des Sports (Diekirch, synth.)"
     },
@@ -17069,9 +17069,9 @@
       "n": "F91 Dudelange",
       "c": 500030
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 0,
+     "as": 8,
+     "gespielt": true,
      "forfait": false,
      "ort": "Stade Gaston Diderich (Luxembourg, synth.)"
     },
@@ -25952,6 +25952,18 @@
     },
     {
      "pl": 2,
+     "id": 44757,
+     "n": "Victoria Rosport II",
+     "sp": 4,
+     "s": 2,
+     "u": 0,
+     "nl": 2,
+     "t": 25,
+     "g": 15,
+     "pkt": 6
+    },
+    {
+     "pl": 3,
      "id": 46761,
      "n": "ENT UMW/Biwer/Berbourg III",
      "sp": 3,
@@ -25963,27 +25975,15 @@
      "pkt": 6
     },
     {
-     "pl": 3,
-     "id": 44757,
-     "n": "Victoria Rosport II",
-     "sp": 3,
-     "s": 1,
-     "u": 0,
-     "nl": 2,
-     "t": 13,
-     "g": 15,
-     "pkt": 3
-    },
-    {
      "pl": 4,
      "id": 46193,
      "n": "CS Grevenmacher II",
-     "sp": 3,
+     "sp": 4,
      "s": 1,
      "u": 0,
-     "nl": 2,
+     "nl": 3,
      "t": 8,
-     "g": 12,
+     "g": 24,
      "pkt": 3
     },
     {
@@ -26194,9 +26194,9 @@
       "n": "Victoria Rosport II",
       "c": 500103
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 0,
+     "as": 12,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Grevenmacher, synth.)"
     }
