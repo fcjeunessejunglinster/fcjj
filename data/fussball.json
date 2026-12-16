@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T11:18:29.134Z",
+ "stand": "2026-12-16T21:18:16.988Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -23618,9 +23618,9 @@
       "n": "ENT Feulen/Grevels/Heiderscheid",
       "c": 500044
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 4,
+     "as": 4,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain 2 (Schieren, synth.)"
     }
