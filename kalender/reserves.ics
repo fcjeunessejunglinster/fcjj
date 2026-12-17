@@ -145,16 +145,6 @@ LOCATION:Terrain 2 (Hobscheid)
 DESCRIPTION:Coupe des Seniors Réserves - 1/16 de Finale\, Spieltag 1
 END:VEVENT
 BEGIN:VEVENT
-UID:flf-1012085-44722@fcjj-app
-DTSTAMP:20260701T000000Z
-DTSTART:20261123T230001Z
-DTEND:20261124T010001Z
-SUMMARY:⚽ FF Norden 02 Weiswampach-Hupperdange I – FCJJ Réserves · Uh
- rzeit offen
-LOCATION:Stade Schmitzgasse (Hupperdange)
-DESCRIPTION:Réserves Classe 2 Série 1\, Spieltag 8
-END:VEVENT
-BEGIN:VEVENT
 UID:flf-1012093-44722@fcjj-app
 DTSTAMP:20260701T000000Z
 DTSTART:20261126T230001Z
@@ -180,6 +170,15 @@ DTEND:20261211T210000Z
 SUMMARY:⚽ FCJJ Réserves – US Rumelange 2:4 (Pokal)
 LOCATION:Terrain 2 (Junglinster\, synth.)
 DESCRIPTION:Coupe des Seniors Réserves - 1/8 de Finale\, Spieltag 1
+END:VEVENT
+BEGIN:VEVENT
+UID:flf-1012085-44722@fcjj-app
+DTSTAMP:20260701T000000Z
+DTSTART:20270209T190000Z
+DTEND:20270209T210000Z
+SUMMARY:⚽ FF Norden 02 Weiswampach-Hupperdange I – FCJJ Réserves
+LOCATION:Stade Schmitzgasse (Hupperdange)
+DESCRIPTION:Réserves Classe 2 Série 1\, Spieltag 8
 END:VEVENT
 BEGIN:VEVENT
 UID:flf-9029913-44722@fcjj-app
