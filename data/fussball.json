@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T02:10:56.105Z",
+ "stand": "2026-12-22T19:18:25.558Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -23101,9 +23101,9 @@
       "n": "US Sandweiler",
       "c": 500105
      },
-     "hs": null,
-     "as": null,
-     "gespielt": false,
+     "hs": 10,
+     "as": 7,
+     "gespielt": true,
      "forfait": false,
      "ort": "Terrain Jos Durbach (Bous, synth.)"
     }
