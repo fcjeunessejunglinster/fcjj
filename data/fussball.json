@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T00:19:56.779Z",
+ "stand": "2026-12-24T13:44:25.241Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -18983,6 +18983,26 @@
      "gespielt": true,
      "forfait": false,
      "ort": "Stade Emile Bintner (Luxembourg, synth.)"
+    },
+    {
+     "id": 9030240,
+     "d": "2027-01-29T20:00:00+01:00",
+     "tag": 29,
+     "h": {
+      "id": 44800,
+      "n": "FC The Belval Belvaux",
+      "c": 500006
+     },
+     "a": {
+      "id": 44722,
+      "n": "Jeunesse Junglinster",
+      "c": 500062
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Stade FC The Belval (Belvaux, synth.)"
     },
     {
      "id": 9029913,
