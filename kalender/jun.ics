@@ -133,4 +133,14 @@ SUMMARY:⚽ FCJJ JUN – FC Lorentzweiler 5:4
 LOCATION:Terrain 2 (Junglinster\, synth.)
 DESCRIPTION:U19 Juniors Cl4 S1 Phase 2\, Spieltag 7
 END:VEVENT
+BEGIN:VEVENT
+UID:flf-9030261-44732@fcjj-app
+DTSTAMP:20260701T000000Z
+DTSTART:20270130T140000Z
+DTEND:20270130T154500Z
+SUMMARY:⚽ ENT Schieren/Colmarberg/Erpeldange I – FCJJ JUN (Freundschaft
+ sspiel)
+LOCATION:Terrain 2 (Erpeldange\, synth.)
+DESCRIPTION:Amicaux 2\, Spieltag 30
+END:VEVENT
 END:VCALENDAR
