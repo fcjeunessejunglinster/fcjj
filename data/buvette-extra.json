@@ -14,10 +14,26 @@
    "bis": "2026-12-12T13:00:00+01:00",
    "titel": "🏟️ LALUX Indoor Cup",
    "ort": "Hall sportif Op Freinen"
+  },
+  {
+   "id": "20270102-0800",
+   "von": "2027-01-02T08:00:00+01:00",
+   "bis": "2027-01-02T10:30:00+01:00",
+   "titel": "🏟️ LALUX Indoor Cup MIN",
+   "ort": "Hall sportif Op Freinen"
+  },
+  {
+   "id": "20270102-1030",
+   "von": "2027-01-02T10:30:00+01:00",
+   "bis": "2027-01-02T13:00:00+01:00",
+   "titel": "🏟️ LALUX Indoor Cup MIN",
+   "ort": "Hall sportif Op Freinen"
   }
  ],
  "_max": "Abweichende Personenzahl je Schicht-ID (z. B. Pokalspiel). Von App und Worker gelesen.",
  "max": {
-  "20261211-2000r": 2
+  "20261211-2000r": 2,
+  "20270102-0800": 3,
+  "20270102-1030": 3
  }
 }
