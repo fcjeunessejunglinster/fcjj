@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30T01:23:09.267Z",
+ "stand": "2026-12-30T17:18:32.400Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -19025,6 +19025,26 @@
      "ort": "Terrain 2 (Erpeldange, synth.)"
     },
     {
+     "id": 9030275,
+     "d": "2027-01-30T15:00:00+01:00",
+     "tag": 30,
+     "h": {
+      "id": 44720,
+      "n": "Jeunesse Junglinster",
+      "c": 500062
+     },
+     "a": {
+      "id": 45000,
+      "n": "Orania Vianden",
+      "c": 500118
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 2 (Junglinster, synth.)"
+    },
+    {
      "id": 9029913,
      "d": "2027-02-12T20:00:00+01:00",
      "tag": 12,
@@ -19043,6 +19063,46 @@
      "gespielt": false,
      "forfait": false,
      "ort": "Terrain 2 (Junglinster, synth.)"
+    },
+    {
+     "id": 9030276,
+     "d": "2027-02-13T17:00:00+01:00",
+     "tag": 13,
+     "h": {
+      "id": 44720,
+      "n": "Jeunesse Junglinster",
+      "c": 500062
+     },
+     "a": {
+      "id": 45093,
+      "n": "US Folschette",
+      "c": 500046
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 2 (Junglinster, synth.)"
+    },
+    {
+     "id": 9030277,
+     "d": "2027-02-23T20:00:00+01:00",
+     "tag": 23,
+     "h": {
+      "id": 44720,
+      "n": "Jeunesse Junglinster",
+      "c": 500062
+     },
+     "a": {
+      "id": 44794,
+      "n": "FC Bastendorf 47",
+      "c": 500003
+     },
+     "hs": null,
+     "as": null,
+     "gespielt": false,
+     "forfait": false,
+     "ort": "Terrain 1 (Junglinster)"
     }
    ],
    "start": "2026-07-16T20:00:00+02:00"
