@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31T01:04:30.424Z",
+ "stand": "2027-01-01T01:26:56.395Z",
  "saison": {
   "id": "20262027",
   "n": "Saison 2026-2027"
@@ -26740,7 +26740,7 @@
   }
  },
  "kategorien": {
-  "tag": "2026-12-31",
+  "tag": "2027-01-01",
   "saison": "20262027",
   "ids": {
    "1": "SEN",
@@ -26822,186 +26822,6 @@
  },
  "nati": {
   "spiele": [
-   {
-    "id": 13823340,
-    "d": "2025-03-22T18:00:00+01:00",
-    "slug": "luxemburg-m1-schweden-m1-250322_2",
-    "h": {
-     "id": "Luxemburg",
-     "n": "Luxemburg"
-    },
-    "a": {
-     "id": "Schweden",
-     "n": "Schweden"
-    },
-    "hs": 1,
-    "as": 0,
-    "gespielt": true,
-    "wett": "Testspiele",
-    "runde": null
-   },
-   {
-    "id": 13800564,
-    "d": "2025-03-25T20:45:00+01:00",
-    "slug": "schweiz-m1-luxemburg-m1-250325",
-    "h": {
-     "id": "Schweiz",
-     "n": "Schweiz"
-    },
-    "a": {
-     "id": "Luxemburg",
-     "n": "Luxemburg"
-    },
-    "hs": 3,
-    "as": 1,
-    "gespielt": true,
-    "wett": "Testspiele",
-    "runde": null
-   },
-   {
-    "id": 13870197,
-    "d": "2025-06-06T19:00:00+02:00",
-    "slug": "luxemburg-m1-slowenien-m1-250606",
-    "h": {
-     "id": "Luxemburg",
-     "n": "Luxemburg"
-    },
-    "a": {
-     "id": "Slowenien",
-     "n": "Slowenien"
-    },
-    "hs": 0,
-    "as": 1,
-    "gespielt": true,
-    "wett": "Testspiele",
-    "runde": null
-   },
-   {
-    "id": 13870198,
-    "d": "2025-06-10T20:45:00+02:00",
-    "slug": "luxemburg-m1-republik-irland-m1-250610",
-    "h": {
-     "id": "Luxemburg",
-     "n": "Luxemburg"
-    },
-    "a": {
-     "id": "Republik Irland",
-     "n": "Republik Irland"
-    },
-    "hs": 0,
-    "as": 0,
-    "gespielt": true,
-    "wett": "Testspiele",
-    "runde": null
-   },
-   {
-    "id": 13755677,
-    "d": "2025-09-04T20:45:00+02:00",
-    "slug": "luxemburg-m1-nordirland-m1-250904",
-    "h": {
-     "id": "Luxemburg",
-     "n": "Luxemburg"
-    },
-    "a": {
-     "id": "Nordirland",
-     "n": "Nordirland"
-    },
-    "hs": 1,
-    "as": 3,
-    "gespielt": true,
-    "wett": "WM-Qualifikation",
-    "runde": "A"
-   },
-   {
-    "id": 13755682,
-    "d": "2025-09-07T20:45:00+02:00",
-    "slug": "luxemburg-m1-slowakei-m1-250907",
-    "h": {
-     "id": "Luxemburg",
-     "n": "Luxemburg"
-    },
-    "a": {
-     "id": "Slowakei",
-     "n": "Slowakei"
-    },
-    "hs": 0,
-    "as": 1,
-    "gespielt": true,
-    "wett": "WM-Qualifikation",
-    "runde": "A"
-   },
-   {
-    "id": 13874161,
-    "d": "2025-10-10T20:45:00+02:00",
-    "slug": "deutschland-m1-luxemburg-m1-251010",
-    "h": {
-     "id": "Deutschland",
-     "n": "Deutschland"
-    },
-    "a": {
-     "id": "Luxemburg",
-     "n": "Luxemburg"
-    },
-    "hs": 4,
-    "as": 0,
-    "gespielt": true,
-    "wett": "WM-Qualifikation",
-    "runde": "A"
-   },
-   {
-    "id": 13755676,
-    "d": "2025-10-13T20:45:00+02:00",
-    "slug": "slowakei-m1-luxemburg-m1-251013",
-    "h": {
-     "id": "Slowakei",
-     "n": "Slowakei"
-    },
-    "a": {
-     "id": "Luxemburg",
-     "n": "Luxemburg"
-    },
-    "hs": 2,
-    "as": 0,
-    "gespielt": true,
-    "wett": "WM-Qualifikation",
-    "runde": "A"
-   },
-   {
-    "id": 13874163,
-    "d": "2025-11-14T20:45:00+01:00",
-    "slug": "luxemburg-m1-deutschland-m1-251114",
-    "h": {
-     "id": "Luxemburg",
-     "n": "Luxemburg"
-    },
-    "a": {
-     "id": "Deutschland",
-     "n": "Deutschland"
-    },
-    "hs": 0,
-    "as": 2,
-    "gespielt": true,
-    "wett": "WM-Qualifikation",
-    "runde": "A"
-   },
-   {
-    "id": 13755683,
-    "d": "2025-11-17T20:45:00+01:00",
-    "slug": "nordirland-m1-luxemburg-m1-251117",
-    "h": {
-     "id": "Nordirland",
-     "n": "Nordirland"
-    },
-    "a": {
-     "id": "Luxemburg",
-     "n": "Luxemburg"
-    },
-    "hs": 1,
-    "as": 0,
-    "gespielt": true,
-    "wett": "WM-Qualifikation",
-    "runde": "A"
-   },
    {
     "id": 14784205,
     "d": "2026-03-26T18:00:00+01:00",
